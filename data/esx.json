@@ -1,7 +1,7 @@
 {
   "source": "Ethiopian Securities Exchange",
   "sourceUrl": "https://esx.et/equity-market/listed-companies/",
-  "fetchedAt": "2026-11-28T11:48:15.527Z",
+  "fetchedAt": "2026-11-29T12:00:13.592Z",
   "available": true,
   "note": "Company list as published on ESX's Listed Companies page. The page carries no prices, so none are shown; for prices use ESX directly.",
   "companies": [
