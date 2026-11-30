@@ -1,7 +1,7 @@
 {
   "source": "Radio Browser directory",
   "sourceUrl": "https://www.radio-browser.info/",
-  "fetchedAt": "2026-11-29T12:00:12.661Z",
+  "fetchedAt": "2026-11-30T13:46:46.999Z",
   "available": true,
   "note": "Station list and stream addresses come from the Radio Browser community directory, which health-checks each stream; a stream can still be down or blocked for you. Audio plays straight from each station's own stream host. This dashboard is not affiliated with any station.",
   "stations": [
@@ -39,6 +39,17 @@
       "lastCheck": "2026-11-27"
     },
     {
+      "id": "5c0d053a-f28f-45dd-97cc-06d85209cdda",
+      "name": "TIRITA 97.6 FM",
+      "url": "https://stream.zeno.fm/x751reg18zhvv",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "",
+      "tags": "",
+      "homepage": "https://stream.zeno.fm/x751reg18zhvv",
+      "lastCheck": "2026-11-27"
+    },
+    {
       "id": "1711b4da-1e44-49c1-98be-a690d8decacb",
       "name": "Tizta ትዝታ FM",
       "url": "https://stream.zeno.fm/55nlq5yzqlftv",
@@ -61,14 +72,14 @@
       "lastCheck": "2026-11-27"
     },
     {
-      "id": "dbbee4e3-a0ee-4405-9d70-2a558233dcc4",
-      "name": "Ahadu Radio",
-      "url": "https://stream-155.zeno.fm/txxpndf1wwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0eHhwbmRmMXd3enV2IiwiaG9zdCI6InN0cmVhbS0xNTUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ilp6VmgwOG5XUUFtWXQySm5OYk5XbXciLCJpYXQiOjE3MzAyMjY1NTksImV4cCI6MTczMDIyNjYxOX0.AnMCHL-Etgnu9fOBcU_h1hawhJJv_PcXGHBS2BOlzV0",
+      "id": "a46114c6-db82-4d3b-a9da-4a981504f7ff",
+      "name": "EthiOldies",
+      "url": "https://www.ethioldies.com/listen/ethioldies/radio.mp3",
       "codec": "MP3",
-      "bitrate": 128,
+      "bitrate": 192,
       "language": "",
       "tags": "",
-      "homepage": "https://www.ahaduradio.com/",
+      "homepage": "https://www.ethioldies.com/",
       "lastCheck": "2026-11-27"
     },
     {
@@ -83,25 +94,14 @@
       "lastCheck": "2026-11-26"
     },
     {
-      "id": "5c0d053a-f28f-45dd-97cc-06d85209cdda",
-      "name": "TIRITA 97.6 FM",
-      "url": "https://stream.zeno.fm/x751reg18zhvv",
+      "id": "dbbee4e3-a0ee-4405-9d70-2a558233dcc4",
+      "name": "Ahadu Radio",
+      "url": "https://stream-155.zeno.fm/txxpndf1wwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0eHhwbmRmMXd3enV2IiwiaG9zdCI6InN0cmVhbS0xNTUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ilp6VmgwOG5XUUFtWXQySm5OYk5XbXciLCJpYXQiOjE3MzAyMjY1NTksImV4cCI6MTczMDIyNjYxOX0.AnMCHL-Etgnu9fOBcU_h1hawhJJv_PcXGHBS2BOlzV0",
       "codec": "MP3",
       "bitrate": 128,
       "language": "",
       "tags": "",
-      "homepage": "https://stream.zeno.fm/x751reg18zhvv",
-      "lastCheck": "2026-11-27"
-    },
-    {
-      "id": "a46114c6-db82-4d3b-a9da-4a981504f7ff",
-      "name": "EthiOldies",
-      "url": "https://www.ethioldies.com/listen/ethioldies/radio.mp3",
-      "codec": "MP3",
-      "bitrate": 192,
-      "language": "",
-      "tags": "",
-      "homepage": "https://www.ethioldies.com/",
+      "homepage": "https://www.ahaduradio.com/",
       "lastCheck": "2026-11-27"
     },
     {
@@ -113,28 +113,6 @@
       "language": "amharic",
       "tags": "amharic,football,soccer,sports",
       "homepage": "https://zeno.fm/radio/Mereja/",
-      "lastCheck": "2026-11-27"
-    },
-    {
-      "id": "ca47343d-6126-4482-9ffe-42ea52f6c9c6",
-      "name": "Voice of Ethiopia",
-      "url": "https://node-34.zeno.fm/hubm64kkr2zuv",
-      "codec": "MP3",
-      "bitrate": 128,
-      "language": "amharic,english",
-      "tags": "african music",
-      "homepage": "https://zeno.fm/radio/voice-of-Ethiopia/",
-      "lastCheck": "2026-11-27"
-    },
-    {
-      "id": "448a7bdc-29b1-4953-b134-1e8ae5a087c6",
-      "name": "Jano FM",
-      "url": "https://stream-54.zeno.fm/1cyn1as4v68uv?zs=6ALEcBPQR5Wq6_T-zr8TDw",
-      "codec": "MP3",
-      "bitrate": 128,
-      "language": "amharic",
-      "tags": "african music",
-      "homepage": "https://zeno.fm/radio/jano-fm/",
       "lastCheck": "2026-11-27"
     },
     {
@@ -171,15 +149,15 @@
       "lastCheck": "2026-11-27"
     },
     {
-      "id": "94984219-a38e-47b3-ba54-206761e93d62",
-      "name": "YeneVibe Radio",
-      "url": "https://stream.yeneviberadio.com/",
+      "id": "ca47343d-6126-4482-9ffe-42ea52f6c9c6",
+      "name": "Voice of Ethiopia",
+      "url": "https://node-34.zeno.fm/hubm64kkr2zuv",
       "codec": "MP3",
       "bitrate": 128,
       "language": "amharic,english",
-      "tags": "addis ababa,amharic,entertainment,ethio-pop,ethiopian,music,talk,tizita",
-      "homepage": "https://yeneviberadio.com/",
-      "lastCheck": "2026-11-25"
+      "tags": "african music",
+      "homepage": "https://zeno.fm/radio/voice-of-Ethiopia/",
+      "lastCheck": "2026-11-27"
     },
     {
       "id": "9192cd80-b402-4b63-b265-066d065b8659",
@@ -191,6 +169,28 @@
       "tags": "",
       "homepage": "https://www.taemmedia.com/",
       "lastCheck": "2026-11-27"
+    },
+    {
+      "id": "448a7bdc-29b1-4953-b134-1e8ae5a087c6",
+      "name": "Jano FM",
+      "url": "https://stream-54.zeno.fm/1cyn1as4v68uv?zs=6ALEcBPQR5Wq6_T-zr8TDw",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "amharic",
+      "tags": "african music",
+      "homepage": "https://zeno.fm/radio/jano-fm/",
+      "lastCheck": "2026-11-27"
+    },
+    {
+      "id": "94984219-a38e-47b3-ba54-206761e93d62",
+      "name": "YeneVibe Radio",
+      "url": "https://stream.yeneviberadio.com/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "amharic,english",
+      "tags": "addis ababa,amharic,entertainment,ethio-pop,ethiopian,music,talk,tizita",
+      "homepage": "https://yeneviberadio.com/",
+      "lastCheck": "2026-11-25"
     },
     {
       "id": "ca56cd1c-50b2-44ca-a7af-070b88f99031",

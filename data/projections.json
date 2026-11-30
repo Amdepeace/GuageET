@@ -1,7 +1,7 @@
 {
   "source": "IMF WEO projections",
   "sourceUrl": "https://www.imf.org/en/Publications/WEO",
-  "fetchedAt": "2026-11-29T12:00:09.919Z",
+  "fetchedAt": "2026-11-30T13:46:44.404Z",
   "available": true,
   "note": "IMF staff estimates and projections as last published (WEO is revised each April and October); they are the IMF's, not this dashboard's. Projections are conditional on the IMF's assumptions and often miss in a crisis.",
   "series": [

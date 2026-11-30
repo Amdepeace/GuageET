@@ -158,7 +158,7 @@
           "period": "2025",
           "source": "IMF WEO",
           "sourceUrl": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/ETH",
-          "fetchedAt": "2026-11-25T13:22:56.958Z"
+          "fetchedAt": "2026-11-30T13:47:44.021Z"
         }
       ]
     },
@@ -319,7 +319,7 @@
           "period": "2025",
           "source": "IMF WEO",
           "sourceUrl": "https://www.imf.org/external/datamapper/PCPIPCH@WEO/ETH",
-          "fetchedAt": "2026-11-25T13:22:56.958Z"
+          "fetchedAt": "2026-11-30T13:47:44.021Z"
         }
       ]
     },

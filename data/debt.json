@@ -1,7 +1,7 @@
 {
   "source": "World Bank IDS",
   "sourceUrl": "https://www.worldbank.org/en/programs/debt-statistics/ids",
-  "fetchedAt": "2026-11-29T11:59:01.898Z",
+  "fetchedAt": "2026-11-30T13:45:19.311Z",
   "composition": [
     {
       "id": "multilateral",
