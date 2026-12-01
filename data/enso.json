@@ -1,7 +1,7 @@
 {
   "source": "NOAA CPC (ENSO)",
   "sourceUrl": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-  "fetchedAt": "2026-11-30T13:47:42.834Z",
+  "fetchedAt": "2026-12-01T21:09:24.065Z",
   "available": true,
   "weekly": [
     {
@@ -2083,8 +2083,8 @@
     {
       "season": "ASO",
       "year": 2026,
-      "total": 29.23,
-      "anom": 2.46
+      "total": 29.28,
+      "anom": 2.51
     }
   ],
   "episodes": [
@@ -3072,7 +3072,7 @@
     {
       "name": "AMJ 2026",
       "start": "AMJ 2026",
-      "peak": 2.46,
+      "peak": 2.51,
       "peakSeason": "ASO 2026",
       "current": true,
       "series": [
@@ -3106,7 +3106,7 @@
         },
         {
           "k": 4,
-          "v": 2.46
+          "v": 2.51
         }
       ]
     }

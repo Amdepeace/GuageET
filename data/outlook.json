@@ -1,22 +1,18 @@
 {
-  "generatedAt": "2026-11-30T13:47:47.187Z",
+  "generatedAt": "2026-12-01T21:09:25.828Z",
   "available": true,
   "skillful": false,
   "series": "Conflict events per month, Ethiopia (ACLED via HDX HAPI)",
-  "through": "2026-10",
-  "method": "Damped-trend exponential smoothing (alpha 0.2, beta 0.2, phi 0.98) chosen on data before the backtest window; range = 10th to 90th percentile of past errors. Baseline = mean of the last 3 months.",
+  "through": "2026-11",
+  "method": "Damped-trend exponential smoothing (alpha 0.3, beta 0.2, phi 0.9) chosen on data before the backtest window; range = 10th to 90th percentile of past errors. Baseline = mean of the last 3 months.",
   "note": "The model did not beat a simple 3-month average in the backtest, so no outlook is published. Past counts alone do not predict the next months.",
   "backtest": {
     "origins": 18,
-    "maeModel": 56,
-    "maeBaseline": 57,
-    "skill": 0.02
+    "maeModel": 62,
+    "maeBaseline": 60,
+    "skill": -0.02
   },
   "history": [
-    {
-      "month": "2023-11",
-      "value": 244
-    },
     {
       "month": "2023-12",
       "value": 201
@@ -156,6 +152,10 @@
     {
       "month": "2026-10",
       "value": 424
+    },
+    {
+      "month": "2026-11",
+      "value": 161
     }
   ],
   "forecast": []

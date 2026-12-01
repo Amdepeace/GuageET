@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T11:57:26.943Z",
+  "fetchedAt": "2026-12-01T21:04:47.255Z",
   "source": "IMF PortWatch",
   "sourceUrl": "https://portwatch.imf.org/",
   "chokepoints": [
@@ -7,41 +7,6 @@
       "id": "chokepoint4",
       "name": "Bab el-Mandeb Strait",
       "history": [
-        {
-          "date": "2026-07-26",
-          "ships": 22,
-          "capacity": 884038
-        },
-        {
-          "date": "2026-07-27",
-          "ships": 30,
-          "capacity": 1376073
-        },
-        {
-          "date": "2026-07-28",
-          "ships": 33,
-          "capacity": 1179765
-        },
-        {
-          "date": "2026-07-29",
-          "ships": 34,
-          "capacity": 765593
-        },
-        {
-          "date": "2026-07-30",
-          "ships": 38,
-          "capacity": 734770
-        },
-        {
-          "date": "2026-07-31",
-          "ships": 28,
-          "capacity": 614761
-        },
-        {
-          "date": "2026-08-01",
-          "ships": 20,
-          "capacity": 626072
-        },
         {
           "date": "2026-08-02",
           "ships": 30,
@@ -606,6 +571,41 @@
           "date": "2026-11-22",
           "ships": 20,
           "capacity": 785002
+        },
+        {
+          "date": "2026-11-23",
+          "ships": 25,
+          "capacity": 819668
+        },
+        {
+          "date": "2026-11-24",
+          "ships": 28,
+          "capacity": 936706
+        },
+        {
+          "date": "2026-11-25",
+          "ships": 29,
+          "capacity": 993486
+        },
+        {
+          "date": "2026-11-26",
+          "ships": 30,
+          "capacity": 886781
+        },
+        {
+          "date": "2026-11-27",
+          "ships": 23,
+          "capacity": 945552
+        },
+        {
+          "date": "2026-11-28",
+          "ships": 20,
+          "capacity": 701514
+        },
+        {
+          "date": "2026-11-29",
+          "ships": 23,
+          "capacity": 695884
         }
       ],
       "baselineShips": 27
@@ -614,41 +614,6 @@
       "id": "chokepoint1",
       "name": "Suez Canal",
       "history": [
-        {
-          "date": "2026-07-26",
-          "ships": 42,
-          "capacity": 1468369
-        },
-        {
-          "date": "2026-07-27",
-          "ships": 46,
-          "capacity": 2017081
-        },
-        {
-          "date": "2026-07-28",
-          "ships": 43,
-          "capacity": 1711440
-        },
-        {
-          "date": "2026-07-29",
-          "ships": 39,
-          "capacity": 1394958
-        },
-        {
-          "date": "2026-07-30",
-          "ships": 47,
-          "capacity": 1490722
-        },
-        {
-          "date": "2026-07-31",
-          "ships": 38,
-          "capacity": 1702919
-        },
-        {
-          "date": "2026-08-01",
-          "ships": 42,
-          "capacity": 1054183
-        },
         {
           "date": "2026-08-02",
           "ships": 31,
@@ -1213,6 +1178,41 @@
           "date": "2026-11-22",
           "ships": 33,
           "capacity": 1720069
+        },
+        {
+          "date": "2026-11-23",
+          "ships": 51,
+          "capacity": 1744590
+        },
+        {
+          "date": "2026-11-24",
+          "ships": 41,
+          "capacity": 1721305
+        },
+        {
+          "date": "2026-11-25",
+          "ships": 38,
+          "capacity": 1910926
+        },
+        {
+          "date": "2026-11-26",
+          "ships": 50,
+          "capacity": 2203320
+        },
+        {
+          "date": "2026-11-27",
+          "ships": 38,
+          "capacity": 1824364
+        },
+        {
+          "date": "2026-11-28",
+          "ships": 36,
+          "capacity": 1549318
+        },
+        {
+          "date": "2026-11-29",
+          "ships": 41,
+          "capacity": 1765947
         }
       ],
       "baselineShips": 42
