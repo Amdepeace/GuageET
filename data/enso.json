@@ -1,7 +1,7 @@
 {
   "source": "NOAA CPC (ENSO)",
   "sourceUrl": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-  "fetchedAt": "2026-12-01T21:09:24.065Z",
+  "fetchedAt": "2026-12-03T02:22:47.620Z",
   "available": true,
   "weekly": [
     {

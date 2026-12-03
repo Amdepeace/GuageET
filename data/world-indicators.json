@@ -1,7 +1,7 @@
 {
   "source": "World Bank WDI",
   "sourceUrl": "https://data.worldbank.org/",
-  "fetchedAt": "2026-12-01T21:03:49.768Z",
+  "fetchedAt": "2026-12-03T02:16:55.855Z",
   "countries": {
     "AFE": {
       "population": {
