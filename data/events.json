@@ -1018,5 +1018,17 @@
     "kind": "source_recovered",
     "source": "IMF PortWatch (ports)",
     "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-04T04:20:38.023Z",
+    "kind": "source_error",
+    "source": "ACLED via HDX HAPI",
+    "message": "Fetch failed: HTTP 406"
+  },
+  {
+    "at": "2026-12-04T04:21:28.594Z",
+    "kind": "source_error",
+    "source": "OCHA COD-PS via HDX HAPI",
+    "message": "Fetch failed: HTTP 406"
   }
 ]

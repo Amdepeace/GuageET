@@ -2,8 +2,8 @@
   "World Bank WDI": {
     "source": "World Bank WDI",
     "expectedRefreshDays": 1,
-    "lastAttemptAt": "2026-12-03T02:16:55.613Z",
-    "lastSuccessAt": "2026-12-03T02:16:55.613Z",
+    "lastAttemptAt": "2026-12-04T04:17:20.687Z",
+    "lastSuccessAt": "2026-12-04T04:17:20.687Z",
     "lastError": null
   },
   "IMF WEO": {
@@ -16,162 +16,162 @@
   "World Bank (world indicators)": {
     "source": "World Bank (world indicators)",
     "expectedRefreshDays": 30,
-    "lastAttemptAt": "2026-12-03T02:18:20.909Z",
-    "lastSuccessAt": "2026-12-03T02:18:20.909Z",
+    "lastAttemptAt": "2026-12-04T04:17:32.605Z",
+    "lastSuccessAt": "2026-12-04T04:17:32.605Z",
     "lastError": null
   },
   "World Bank Pink Sheet": {
     "source": "World Bank Pink Sheet",
     "expectedRefreshDays": 35,
-    "lastAttemptAt": "2026-12-03T02:18:21.759Z",
-    "lastSuccessAt": "2026-12-03T02:18:21.759Z",
+    "lastAttemptAt": "2026-12-04T04:17:33.782Z",
+    "lastSuccessAt": "2026-12-04T04:17:33.782Z",
     "lastError": null
   },
   "open.er-api.com": {
     "source": "open.er-api.com",
     "expectedRefreshDays": 1,
-    "lastAttemptAt": "2026-12-03T02:18:22.341Z",
-    "lastSuccessAt": "2026-12-03T02:18:22.341Z",
+    "lastAttemptAt": "2026-12-04T04:17:34.461Z",
+    "lastSuccessAt": "2026-12-04T04:17:34.461Z",
     "lastError": null
   },
   "GDELT": {
     "source": "GDELT",
     "expectedRefreshDays": 1,
-    "lastAttemptAt": "2026-12-03T02:19:04.428Z",
+    "lastAttemptAt": "2026-12-04T04:18:17.750Z",
     "lastSuccessAt": null,
     "lastError": "429 rate limited"
   },
   "IMF PortWatch": {
     "source": "IMF PortWatch",
     "expectedRefreshDays": 2,
-    "lastAttemptAt": "2026-12-03T02:19:21.748Z",
-    "lastSuccessAt": "2026-12-03T02:19:21.748Z",
+    "lastAttemptAt": "2026-12-04T04:18:37.019Z",
+    "lastSuccessAt": "2026-12-04T04:18:37.019Z",
     "lastError": null
   },
   "UN Comtrade": {
     "source": "UN Comtrade",
     "expectedRefreshDays": 40,
-    "lastAttemptAt": "2026-12-03T02:20:54.692Z",
-    "lastSuccessAt": "2026-12-03T02:20:54.692Z",
+    "lastAttemptAt": "2026-12-04T04:20:19.520Z",
+    "lastSuccessAt": "2026-12-04T04:20:19.520Z",
     "lastError": null
   },
   "World Bank IDS": {
     "source": "World Bank IDS",
     "expectedRefreshDays": 400,
-    "lastAttemptAt": "2026-12-03T02:21:41.335Z",
-    "lastSuccessAt": "2026-12-03T02:21:41.335Z",
+    "lastAttemptAt": "2026-12-04T04:20:21.344Z",
+    "lastSuccessAt": "2026-12-04T04:20:21.344Z",
     "lastError": null
   },
   "HDX (HAPI)": {
     "source": "HDX (HAPI)",
     "expectedRefreshDays": 30,
-    "lastAttemptAt": "2026-12-03T02:21:43.243Z",
-    "lastSuccessAt": "2026-12-03T02:21:43.243Z",
+    "lastAttemptAt": "2026-12-04T04:20:21.852Z",
+    "lastSuccessAt": "2026-12-04T04:20:21.852Z",
     "lastError": null
   },
   "News RSS": {
     "source": "News RSS",
     "expectedRefreshDays": 1,
-    "lastAttemptAt": "2026-12-03T02:19:11.920Z",
-    "lastSuccessAt": "2026-12-03T02:19:11.920Z",
+    "lastAttemptAt": "2026-12-04T04:18:32.265Z",
+    "lastSuccessAt": "2026-12-04T04:18:32.265Z",
     "lastError": null
   },
   "Open-Meteo Historical Weather (ERA5)": {
     "source": "Open-Meteo Historical Weather (ERA5)",
     "expectedRefreshDays": 168,
-    "lastAttemptAt": "2026-12-03T02:22:02.207Z",
-    "lastSuccessAt": "2026-12-03T02:22:02.207Z",
+    "lastAttemptAt": "2026-12-04T04:20:37.477Z",
+    "lastSuccessAt": "2026-12-04T04:20:37.477Z",
     "lastError": null
   },
   "ACLED via HDX HAPI": {
     "source": "ACLED via HDX HAPI",
     "expectedRefreshDays": 35,
-    "lastAttemptAt": "2026-12-03T02:22:20.167Z",
+    "lastAttemptAt": "2026-12-04T04:20:38.023Z",
     "lastSuccessAt": "2026-12-03T02:22:20.167Z",
-    "lastError": null
+    "lastError": "HTTP 406"
   },
   "Rainfall anomaly (ERA5)": {
     "source": "Rainfall anomaly (ERA5)",
     "expectedRefreshDays": 7,
-    "lastAttemptAt": "2026-12-03T02:22:27.056Z",
-    "lastSuccessAt": "2026-12-03T02:22:27.056Z",
+    "lastAttemptAt": "2026-12-04T04:20:45.147Z",
+    "lastSuccessAt": "2026-12-04T04:20:45.147Z",
     "lastError": null
   },
   "IMF WEO projections": {
     "source": "IMF WEO projections",
     "expectedRefreshDays": 7,
-    "lastAttemptAt": "2026-12-03T02:22:29.724Z",
-    "lastSuccessAt": "2026-12-03T02:22:29.724Z",
+    "lastAttemptAt": "2026-12-04T04:20:48.673Z",
+    "lastSuccessAt": "2026-12-04T04:20:48.673Z",
     "lastError": null
   },
   "Radio Browser directory": {
     "source": "Radio Browser directory",
     "expectedRefreshDays": 7,
-    "lastAttemptAt": "2026-12-03T02:22:30.628Z",
-    "lastSuccessAt": "2026-12-03T02:22:30.628Z",
+    "lastAttemptAt": "2026-12-04T04:20:49.520Z",
+    "lastSuccessAt": "2026-12-04T04:20:49.520Z",
     "lastError": null
   },
   "Ethiopian Securities Exchange": {
     "source": "Ethiopian Securities Exchange",
     "expectedRefreshDays": 7,
-    "lastAttemptAt": "2026-12-03T02:22:32.865Z",
-    "lastSuccessAt": "2026-12-03T02:22:32.865Z",
+    "lastAttemptAt": "2026-12-04T04:21:04.717Z",
+    "lastSuccessAt": "2026-12-04T04:21:04.717Z",
     "lastError": null
   },
   "ESX interbank money market": {
     "source": "ESX interbank money market",
     "expectedRefreshDays": 10,
-    "lastAttemptAt": "2026-12-03T02:22:35.095Z",
-    "lastSuccessAt": "2026-12-03T02:22:35.095Z",
+    "lastAttemptAt": "2026-12-04T04:21:19.669Z",
+    "lastSuccessAt": "2026-12-04T04:21:19.669Z",
     "lastError": null
   },
   "World Bank projects (Ethiopia)": {
     "source": "World Bank projects (Ethiopia)",
     "expectedRefreshDays": 7,
-    "lastAttemptAt": "2026-12-03T02:22:35.700Z",
-    "lastSuccessAt": "2026-12-03T02:22:35.700Z",
+    "lastAttemptAt": "2026-12-04T04:21:20.256Z",
+    "lastSuccessAt": "2026-12-04T04:21:20.256Z",
     "lastError": null
   },
   "Conflict outlook (model)": {
     "source": "Conflict outlook (model)",
     "expectedRefreshDays": 35,
-    "lastAttemptAt": "2026-12-03T02:22:48.245Z",
-    "lastSuccessAt": "2026-12-03T02:22:48.245Z",
+    "lastAttemptAt": "2026-12-04T04:21:30.981Z",
+    "lastSuccessAt": "2026-12-04T04:21:30.981Z",
     "lastError": null
   },
   "IMF PortWatch (ports)": {
     "source": "IMF PortWatch (ports)",
     "expectedRefreshDays": 3,
-    "lastAttemptAt": "2026-12-03T02:22:43.483Z",
-    "lastSuccessAt": "2026-12-03T02:22:43.483Z",
+    "lastAttemptAt": "2026-12-04T04:21:25.249Z",
+    "lastSuccessAt": "2026-12-04T04:21:25.249Z",
     "lastError": null
   },
   "World Bank / UN World Population Prospects": {
     "source": "World Bank / UN World Population Prospects",
     "expectedRefreshDays": 35,
-    "lastAttemptAt": "2026-12-03T02:22:44.774Z",
-    "lastSuccessAt": "2026-12-03T02:22:44.774Z",
+    "lastAttemptAt": "2026-12-04T04:21:28.023Z",
+    "lastSuccessAt": "2026-12-04T04:21:28.023Z",
     "lastError": null
   },
   "OCHA COD-PS via HDX HAPI": {
     "source": "OCHA COD-PS via HDX HAPI",
     "expectedRefreshDays": 35,
-    "lastAttemptAt": "2026-12-03T02:22:46.813Z",
+    "lastAttemptAt": "2026-12-04T04:21:28.594Z",
     "lastSuccessAt": "2026-12-03T02:22:46.813Z",
-    "lastError": null
+    "lastError": "HTTP 406"
   },
   "World Bank (rebase check)": {
     "source": "World Bank (rebase check)",
     "expectedRefreshDays": 30,
-    "lastAttemptAt": "2026-12-03T02:22:47.340Z",
-    "lastSuccessAt": "2026-12-03T02:22:47.340Z",
+    "lastAttemptAt": "2026-12-04T04:21:29.659Z",
+    "lastSuccessAt": "2026-12-04T04:21:29.659Z",
     "lastError": null
   },
   "NOAA CPC (ENSO)": {
     "source": "NOAA CPC (ENSO)",
     "expectedRefreshDays": 7,
-    "lastAttemptAt": "2026-12-03T02:22:47.979Z",
-    "lastSuccessAt": "2026-12-03T02:22:47.979Z",
+    "lastAttemptAt": "2026-12-04T04:21:30.622Z",
+    "lastSuccessAt": "2026-12-04T04:21:30.622Z",
     "lastError": null
   }
 }
