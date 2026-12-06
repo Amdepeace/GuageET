@@ -1,7 +1,7 @@
 {
   "source": "World Bank WDI (NY.GDP.MKTP.CN, NY.GDP.MKTP.CD)",
   "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CN?locations=ET",
-  "fetchedAt": "2026-12-05T12:00:45.402Z",
+  "fetchedAt": "2026-12-06T11:57:36.275Z",
   "available": true,
   "gdpBirr": [
     {
