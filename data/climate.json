@@ -1,9 +1,9 @@
 {
   "source": "Open-Meteo Historical Weather (ERA5)",
   "sourceUrl": "https://open-meteo.com/en/docs/historical-weather-api",
-  "fetchedAt": "2026-12-06T11:56:56.886Z",
+  "fetchedAt": "2026-12-07T13:28:30.511Z",
   "baseline": "1991–2020",
-  "throughDate": "2026-11-29",
+  "throughDate": "2026-11-30",
   "note": "ERA5 reanalysis (about 10 km grid), not station measurements. Months marked partial are incomplete and not compared with the normal.",
   "cities": [
     {
@@ -205,8 +205,8 @@
           "month": "2026-11",
           "tempC": 15.8,
           "precipMm": 12,
-          "days": 29,
-          "complete": false
+          "days": 30,
+          "complete": true
         }
       ]
     },
@@ -409,8 +409,8 @@
           "month": "2026-11",
           "tempC": 24.5,
           "precipMm": 16,
-          "days": 29,
-          "complete": false
+          "days": 30,
+          "complete": true
         }
       ]
     },
@@ -611,10 +611,10 @@
         },
         {
           "month": "2026-11",
-          "tempC": 17.9,
+          "tempC": 18,
           "precipMm": 25,
-          "days": 29,
-          "complete": false
+          "days": 30,
+          "complete": true
         }
       ]
     },
@@ -817,8 +817,8 @@
           "month": "2026-11",
           "tempC": 20,
           "precipMm": 25,
-          "days": 29,
-          "complete": false
+          "days": 30,
+          "complete": true
         }
       ]
     },
@@ -1021,8 +1021,8 @@
           "month": "2026-11",
           "tempC": 20.6,
           "precipMm": 48,
-          "days": 29,
-          "complete": false
+          "days": 30,
+          "complete": true
         }
       ]
     },
@@ -1224,9 +1224,9 @@
         {
           "month": "2026-11",
           "tempC": 19.2,
-          "precipMm": 106,
-          "days": 29,
-          "complete": false
+          "precipMm": 107,
+          "days": 30,
+          "complete": true
         }
       ]
     },
@@ -1429,8 +1429,8 @@
           "month": "2026-11",
           "tempC": 17.4,
           "precipMm": 51,
-          "days": 29,
-          "complete": false
+          "days": 30,
+          "complete": true
         }
       ]
     },
@@ -1633,8 +1633,8 @@
           "month": "2026-11",
           "tempC": 19.3,
           "precipMm": 16,
-          "days": 29,
-          "complete": false
+          "days": 30,
+          "complete": true
         }
       ]
     }
