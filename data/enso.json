@@ -1,7 +1,7 @@
 {
   "source": "NOAA CPC (ENSO)",
   "sourceUrl": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-  "fetchedAt": "2026-12-07T13:29:55.925Z",
+  "fetchedAt": "2026-12-08T14:30:25.527Z",
   "available": true,
   "weekly": [
     {
@@ -3137,11 +3137,6 @@
   "mei": [
     {
       "year": 2025,
-      "season": "AM",
-      "value": -0.36
-    },
-    {
-      "year": 2025,
       "season": "MJ",
       "value": -1.17
     },
@@ -3224,6 +3219,11 @@
       "year": 2026,
       "season": "SO",
       "value": 2.53
+    },
+    {
+      "year": 2026,
+      "season": "ON",
+      "value": 2.63
     }
   ],
   "discussion": {
