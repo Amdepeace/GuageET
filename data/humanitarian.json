@@ -1,7 +1,7 @@
 {
   "source": "HDX (HAPI)",
   "sourceUrl": "https://data.humdata.org/",
-  "fetchedAt": "2026-12-08T14:28:59.444Z",
+  "fetchedAt": "2026-12-09T16:46:34.792Z",
   "available": true,
   "note": "Each figure carries its own reference period and original provider (WFP, IPC, OCHA). Some HDX series update infrequently.",
   "peopleInNeed": {

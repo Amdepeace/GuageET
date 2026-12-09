@@ -1,7 +1,7 @@
 {
   "source": "IMF PortWatch (ports)",
   "sourceUrl": "https://portwatch.imf.org/",
-  "fetchedAt": "2026-12-08T14:30:15.592Z",
+  "fetchedAt": "2026-12-09T16:47:46.579Z",
   "available": true,
   "note": "Daily port calls and estimated import/export tonnage from IMF PortWatch, derived from satellite vessel-tracking (AIS) data. Near-live, not live: PortWatch publishes with a lag of several days. Tonnage is PortWatch's estimate, not customs data, and a port with zero calls may simply have poor AIS coverage.",
   "ports": [
