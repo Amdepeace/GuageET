@@ -1,7 +1,7 @@
 {
   "source": "ACLED via HDX HAPI",
   "sourceUrl": "https://hdx-hapi.readthedocs.io/en/latest/data_usage_guides/coordination_and_context/#conflict-events",
-  "fetchedAt": "2026-12-09T16:46:56.574Z",
+  "fetchedAt": "2026-12-10T18:14:44.975Z",
   "available": true,
   "note": "ACLED data via HDX HAPI. Counts are reported events; areas with little media or partner reporting are under-counted, and recent months are often revised upward. Event counts say nothing about the scale of each event.",
   "through": "2026-11",
@@ -10,40 +10,40 @@
     "ET0101": {
       "name": "North Western",
       "region": "Tigray",
-      "events": 66,
+      "events": 81,
       "fatalities": 98,
       "eventsPrior": 29,
       "fatalitiesPrior": 14,
       "byType": {
-        "civilian_targeting": 10,
+        "civilian_targeting": 12,
         "demonstration": 9,
-        "political_violence": 47
+        "political_violence": 60
       }
     },
     "ET0102": {
       "name": "Central",
       "region": "Tigray",
-      "events": 96,
+      "events": 99,
       "fatalities": 127,
       "eventsPrior": 16,
       "fatalitiesPrior": 0,
       "byType": {
         "civilian_targeting": 19,
         "demonstration": 13,
-        "political_violence": 64
+        "political_violence": 67
       }
     },
     "ET0103": {
       "name": "Eastern",
       "region": "Tigray",
-      "events": 38,
+      "events": 49,
       "fatalities": 7,
       "eventsPrior": 23,
       "fatalitiesPrior": 0,
       "byType": {
         "civilian_targeting": 2,
         "demonstration": 14,
-        "political_violence": 22
+        "political_violence": 33
       }
     },
     "ET0104": {
@@ -62,14 +62,14 @@
     "ET0106": {
       "name": "South Eastern",
       "region": "Tigray",
-      "events": 35,
-      "fatalities": 24,
+      "events": 37,
+      "fatalities": 26,
       "eventsPrior": 29,
       "fatalitiesPrior": 6,
       "byType": {
-        "civilian_targeting": 3,
+        "civilian_targeting": 4,
         "demonstration": 7,
-        "political_violence": 25
+        "political_violence": 26
       }
     },
     "ET0107": {
@@ -88,14 +88,14 @@
     "ET0201": {
       "name": "Awsi /Zone 1",
       "region": "Afar",
-      "events": 2,
+      "events": 4,
       "fatalities": 11,
       "eventsPrior": 5,
       "fatalitiesPrior": 11,
       "byType": {
         "civilian_targeting": 0,
         "demonstration": 0,
-        "political_violence": 2
+        "political_violence": 4
       }
     },
     "ET0202": {
@@ -114,14 +114,14 @@
     "ET0203": {
       "name": "Gabi /Zone 3",
       "region": "Afar",
-      "events": 0,
-      "fatalities": 0,
+      "events": 3,
+      "fatalities": 10,
       "eventsPrior": 12,
       "fatalitiesPrior": 15,
       "byType": {
         "civilian_targeting": 0,
         "demonstration": 0,
-        "political_violence": 0
+        "political_violence": 3
       }
     },
     "ET0204": {
@@ -166,79 +166,79 @@
     "ET0302": {
       "name": "South Gondar",
       "region": "Amhara",
-      "events": 228,
-      "fatalities": 520,
+      "events": 242,
+      "fatalities": 530,
       "eventsPrior": 155,
       "fatalitiesPrior": 499,
       "byType": {
         "civilian_targeting": 17,
-        "demonstration": 3,
-        "political_violence": 208
+        "demonstration": 4,
+        "political_violence": 221
       }
     },
     "ET0303": {
       "name": "North Wello",
       "region": "Amhara",
-      "events": 310,
-      "fatalities": 898,
+      "events": 313,
+      "fatalities": 922,
       "eventsPrior": 245,
       "fatalitiesPrior": 690,
       "byType": {
-        "civilian_targeting": 29,
+        "civilian_targeting": 30,
         "demonstration": 6,
-        "political_violence": 275
+        "political_violence": 277
       }
     },
     "ET0304": {
       "name": "South Wello",
       "region": "Amhara",
-      "events": 201,
-      "fatalities": 582,
+      "events": 202,
+      "fatalities": 592,
       "eventsPrior": 110,
       "fatalitiesPrior": 321,
       "byType": {
         "civilian_targeting": 16,
         "demonstration": 2,
-        "political_violence": 183
+        "political_violence": 184
       }
     },
     "ET0305": {
       "name": "North Shewa (AM)",
       "region": "Amhara",
-      "events": 202,
-      "fatalities": 583,
+      "events": 207,
+      "fatalities": 597,
       "eventsPrior": 237,
       "fatalitiesPrior": 624,
       "byType": {
         "civilian_targeting": 19,
         "demonstration": 5,
-        "political_violence": 178
+        "political_violence": 183
       }
     },
     "ET0306": {
       "name": "East Gojam",
       "region": "Amhara",
-      "events": 176,
-      "fatalities": 436,
+      "events": 190,
+      "fatalities": 459,
       "eventsPrior": 173,
       "fatalitiesPrior": 591,
       "byType": {
         "civilian_targeting": 20,
         "demonstration": 8,
-        "political_violence": 148
+        "political_violence": 162
       }
     },
     "ET0307": {
       "name": "West Gojam",
       "region": "Amhara",
-      "events": 184,
-      "fatalities": 428,
+      "events": 191,
+      "fatalities": 464,
       "eventsPrior": 314,
       "fatalitiesPrior": 1086,
       "byType": {
         "civilian_targeting": 14,
         "demonstration": 5,
-        "political_violence": 165
+        "political_violence": 172
       }
     },
     "ET0308": {
@@ -283,53 +283,53 @@
     "ET0311": {
       "name": "Central Gondar",
       "region": "Amhara",
-      "events": 111,
+      "events": 112,
       "fatalities": 513,
       "eventsPrior": 141,
       "fatalitiesPrior": 492,
       "byType": {
         "civilian_targeting": 8,
         "demonstration": 0,
-        "political_violence": 103
+        "political_violence": 104
       }
     },
     "ET0312": {
       "name": "West Gondar",
       "region": "Amhara",
-      "events": 26,
-      "fatalities": 94,
+      "events": 35,
+      "fatalities": 115,
       "eventsPrior": 84,
       "fatalitiesPrior": 243,
       "byType": {
-        "civilian_targeting": 3,
+        "civilian_targeting": 4,
         "demonstration": 2,
-        "political_violence": 21
+        "political_violence": 29
       }
     },
     "ET0401": {
       "name": "West Wellega",
       "region": "Oromia",
-      "events": 32,
-      "fatalities": 73,
+      "events": 34,
+      "fatalities": 82,
       "eventsPrior": 20,
       "fatalitiesPrior": 43,
       "byType": {
         "civilian_targeting": 7,
         "demonstration": 0,
-        "political_violence": 25
+        "political_violence": 27
       }
     },
     "ET0402": {
       "name": "East Wellega",
       "region": "Oromia",
-      "events": 148,
-      "fatalities": 823,
+      "events": 152,
+      "fatalities": 852,
       "eventsPrior": 204,
       "fatalitiesPrior": 367,
       "byType": {
-        "civilian_targeting": 32,
+        "civilian_targeting": 33,
         "demonstration": 9,
-        "political_violence": 107
+        "political_violence": 110
       }
     },
     "ET0403": {
@@ -348,66 +348,66 @@
     "ET0404": {
       "name": "Jimma",
       "region": "Oromia",
-      "events": 19,
-      "fatalities": 16,
+      "events": 20,
+      "fatalities": 26,
       "eventsPrior": 29,
       "fatalitiesPrior": 14,
       "byType": {
         "civilian_targeting": 4,
         "demonstration": 5,
-        "political_violence": 10
+        "political_violence": 11
       }
     },
     "ET0405": {
       "name": "West Shewa",
       "region": "Oromia",
-      "events": 98,
-      "fatalities": 325,
+      "events": 99,
+      "fatalities": 328,
       "eventsPrior": 89,
       "fatalitiesPrior": 330,
       "byType": {
         "civilian_targeting": 22,
         "demonstration": 4,
-        "political_violence": 72
+        "political_violence": 73
       }
     },
     "ET0406": {
       "name": "North Shewa (OR)",
       "region": "Oromia",
-      "events": 62,
-      "fatalities": 143,
+      "events": 64,
+      "fatalities": 163,
       "eventsPrior": 84,
       "fatalitiesPrior": 201,
       "byType": {
-        "civilian_targeting": 13,
+        "civilian_targeting": 14,
         "demonstration": 1,
-        "political_violence": 48
+        "political_violence": 49
       }
     },
     "ET0407": {
       "name": "East Shewa",
       "region": "Oromia",
-      "events": 67,
-      "fatalities": 132,
+      "events": 72,
+      "fatalities": 156,
       "eventsPrior": 77,
       "fatalitiesPrior": 186,
       "byType": {
-        "civilian_targeting": 17,
+        "civilian_targeting": 19,
         "demonstration": 5,
-        "political_violence": 45
+        "political_violence": 48
       }
     },
     "ET0408": {
       "name": "Arsi",
       "region": "Oromia",
-      "events": 185,
-      "fatalities": 429,
+      "events": 187,
+      "fatalities": 439,
       "eventsPrior": 144,
       "fatalitiesPrior": 229,
       "byType": {
-        "civilian_targeting": 72,
+        "civilian_targeting": 73,
         "demonstration": 4,
-        "political_violence": 109
+        "political_violence": 110
       }
     },
     "ET0409": {
@@ -452,27 +452,27 @@
     "ET0412": {
       "name": "Borena",
       "region": "Oromia",
-      "events": 29,
-      "fatalities": 15,
+      "events": 33,
+      "fatalities": 20,
       "eventsPrior": 48,
       "fatalitiesPrior": 35,
       "byType": {
         "civilian_targeting": 2,
         "demonstration": 3,
-        "political_violence": 24
+        "political_violence": 28
       }
     },
     "ET0413": {
       "name": "South West Shewa",
       "region": "Oromia",
-      "events": 32,
-      "fatalities": 82,
+      "events": 34,
+      "fatalities": 92,
       "eventsPrior": 15,
       "fatalitiesPrior": 52,
       "byType": {
-        "civilian_targeting": 7,
+        "civilian_targeting": 8,
         "demonstration": 5,
-        "political_violence": 20
+        "political_violence": 21
       }
     },
     "ET0414": {
@@ -543,14 +543,14 @@
     "ET0419": {
       "name": "Horo Gudru Wellega",
       "region": "Oromia",
-      "events": 94,
-      "fatalities": 396,
+      "events": 100,
+      "fatalities": 424,
       "eventsPrior": 107,
       "fatalitiesPrior": 166,
       "byType": {
-        "civilian_targeting": 30,
-        "demonstration": 4,
-        "political_violence": 60
+        "civilian_targeting": 32,
+        "demonstration": 5,
+        "political_violence": 63
       }
     },
     "ET0420": {
@@ -712,14 +712,14 @@
     "ET0511": {
       "name": "Daawa",
       "region": "Somali",
-      "events": 0,
-      "fatalities": 0,
+      "events": 2,
+      "fatalities": 12,
       "eventsPrior": 2,
       "fatalitiesPrior": 6,
       "byType": {
-        "civilian_targeting": 0,
+        "civilian_targeting": 1,
         "demonstration": 0,
-        "political_violence": 0
+        "political_violence": 1
       }
     },
     "ET0602": {
@@ -907,14 +907,14 @@
     "ET1105": {
       "name": "West Omo",
       "region": "South West Ethiopia",
-      "events": 7,
-      "fatalities": 17,
+      "events": 11,
+      "fatalities": 33,
       "eventsPrior": 1,
       "fatalitiesPrior": 10,
       "byType": {
-        "civilian_targeting": 2,
+        "civilian_targeting": 3,
         "demonstration": 0,
-        "political_violence": 5
+        "political_violence": 8
       }
     },
     "ET1106": {
@@ -1048,7 +1048,7 @@
       }
     },
     "ET07-XXX": {
-      "name": "Amaro",
+      "name": "South Omo",
       "region": "Central Ethiopia",
       "events": 0,
       "fatalities": 0,
@@ -1367,13 +1367,13 @@
     },
     {
       "month": "2026-10",
-      "events": 424,
-      "fatalities": 1016
+      "events": 426,
+      "fatalities": 1026
     },
     {
       "month": "2026-11",
-      "events": 161,
-      "fatalities": 502
+      "events": 284,
+      "fatalities": 818
     }
   ]
 }
