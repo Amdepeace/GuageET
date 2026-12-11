@@ -1,7 +1,7 @@
 {
   "source": "ESX interbank money market",
   "sourceUrl": "https://esx.et/fixed-income-market/data/",
-  "fetchedAt": "2026-12-10T18:15:28.862Z",
+  "fetchedAt": "2026-12-11T19:39:25.666Z",
   "available": true,
   "note": "Weekly statistics for interbank loans traded on ESX, as published by ESX. The rate is the weighted-average interest rate; change is the weekly move in percentage points as published. A thin week (few trades) can move a lot.",
   "weeks": [
@@ -1282,6 +1282,24 @@
       "trades": 6,
       "rate": 12.79,
       "changePts": -3.54
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-11",
+      "maturity": "7d",
+      "volumeEtb": 46400000000,
+      "trades": 49,
+      "rate": 14.42,
+      "changePts": 1.48
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-11",
+      "maturity": "overnight",
+      "volumeEtb": 7200000000,
+      "trades": 8,
+      "rate": 14.46,
+      "changePts": 1.7
     }
   ]
 }

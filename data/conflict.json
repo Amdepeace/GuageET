@@ -1,7 +1,7 @@
 {
   "source": "ACLED via HDX HAPI",
   "sourceUrl": "https://hdx-hapi.readthedocs.io/en/latest/data_usage_guides/coordination_and_context/#conflict-events",
-  "fetchedAt": "2026-12-10T18:14:44.975Z",
+  "fetchedAt": "2026-12-11T19:38:12.921Z",
   "available": true,
   "note": "ACLED data via HDX HAPI. Counts are reported events; areas with little media or partner reporting are under-counted, and recent months are often revised upward. Event counts say nothing about the scale of each event.",
   "through": "2026-11",
