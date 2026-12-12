@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:40:23.129Z",
+  "generatedAt": "2026-12-12T18:16:25.341Z",
   "available": true,
   "skillful": false,
   "series": "Conflict events per month, Ethiopia (ACLED via HDX HAPI)",
@@ -8,7 +8,7 @@
   "note": "The model did not beat a simple 3-month average in the backtest, so no outlook is published. Past counts alone do not predict the next months.",
   "backtest": {
     "origins": 18,
-    "maeModel": 60,
+    "maeModel": 61,
     "maeBaseline": 59,
     "skill": -0.03
   },
@@ -155,7 +155,7 @@
     },
     {
       "month": "2026-11",
-      "value": 284
+      "value": 318
     }
   ],
   "forecast": []
