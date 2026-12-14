@@ -1042,5 +1042,29 @@
     "kind": "source_recovered",
     "source": "OCHA COD-PS via HDX HAPI",
     "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-14T19:24:01.132Z",
+    "kind": "source_error",
+    "source": "IMF PortWatch",
+    "message": "Fetch failed: Bab el-Mandeb Strait: ArcGIS error 429: Unable to perform query. Too many requests.; Suez Canal: ArcGIS error 429: Unable to perform query. Too many requests."
+  },
+  {
+    "at": "2026-12-14T19:27:09.181Z",
+    "kind": "source_error",
+    "source": "Ethiopian Securities Exchange",
+    "message": "Fetch failed: fetch failed"
+  },
+  {
+    "at": "2026-12-14T19:27:54.944Z",
+    "kind": "source_error",
+    "source": "ESX interbank money market",
+    "message": "Fetch failed: fetch failed"
+  },
+  {
+    "at": "2026-12-14T19:31:12.038Z",
+    "kind": "source_error",
+    "source": "IMF PortWatch (ports)",
+    "message": "Fetch failed: ArcGIS error 429: Unable to perform query. Too many requests."
   }
 ]
