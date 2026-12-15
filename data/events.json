@@ -1066,5 +1066,29 @@
     "kind": "source_error",
     "source": "IMF PortWatch (ports)",
     "message": "Fetch failed: ArcGIS error 429: Unable to perform query. Too many requests."
+  },
+  {
+    "at": "2026-12-15T23:08:26.928Z",
+    "kind": "source_recovered",
+    "source": "IMF PortWatch",
+    "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-15T23:11:47.201Z",
+    "kind": "source_recovered",
+    "source": "Ethiopian Securities Exchange",
+    "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-15T23:11:49.486Z",
+    "kind": "source_recovered",
+    "source": "ESX interbank money market",
+    "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-15T23:11:55.418Z",
+    "kind": "source_recovered",
+    "source": "IMF PortWatch (ports)",
+    "message": "Source recovered"
   }
 ]
