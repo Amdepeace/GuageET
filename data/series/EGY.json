@@ -2713,22 +2713,40 @@
           "fetchedAt": "2026-11-22T14:13:40.375Z"
         },
         {
-          "value": 82.0803858167894,
+          "value": 82.0803833007812,
           "unit": "% of people 15+",
           "asOf": "2021-12-31",
           "period": "2021",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG",
-          "fetchedAt": "2026-11-22T14:13:40.375Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         },
         {
-          "value": 79.4531619498685,
+          "value": 79.4499969482422,
           "unit": "% of people 15+",
           "asOf": "2022-12-31",
           "period": "2022",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG",
-          "fetchedAt": "2026-11-22T14:13:40.375Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
+        },
+        {
+          "value": 80,
+          "unit": "% of people 15+",
+          "asOf": "2023-12-31",
+          "period": "2023",
+          "source": "World Bank WDI",
+          "sourceUrl": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG",
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
+        },
+        {
+          "value": 80.3600006103516,
+          "unit": "% of people 15+",
+          "asOf": "2024-12-31",
+          "period": "2024",
+          "source": "World Bank WDI",
+          "sourceUrl": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG",
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         }
       ],
       "alternatives": []
@@ -3155,6 +3173,15 @@
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2?locations=EG",
           "fetchedAt": "2026-11-22T14:13:40.375Z"
+        },
+        {
+          "value": 103.968180219327,
+          "unit": "per 100 people",
+          "asOf": "2025-12-31",
+          "period": "2025",
+          "source": "World Bank WDI",
+          "sourceUrl": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2?locations=EG",
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         }
       ],
       "alternatives": []
@@ -3574,31 +3601,31 @@
           "fetchedAt": "2026-11-22T14:13:40.375Z"
         },
         {
-          "value": 3456.78965212363,
+          "value": 3456.78968456253,
           "unit": "current US$",
           "asOf": "2023-12-31",
           "period": "2023",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=EG",
-          "fetchedAt": "2026-11-22T14:13:40.375Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         },
         {
-          "value": 3338.47371043679,
+          "value": 3338.47371395895,
           "unit": "current US$",
           "asOf": "2024-12-31",
           "period": "2024",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=EG",
-          "fetchedAt": "2026-11-22T14:13:40.375Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         },
         {
-          "value": 3085.80712036204,
+          "value": 3085.80713059139,
           "unit": "current US$",
           "asOf": "2025-12-31",
           "period": "2025",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=EG",
-          "fetchedAt": "2026-11-22T14:13:40.375Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         }
       ],
       "alternatives": []
@@ -3725,31 +3752,31 @@
           "fetchedAt": "2026-11-22T14:13:40.375Z"
         },
         {
-          "value": -3.17338763053557,
+          "value": -3.17338760075615,
           "unit": "% of GDP",
           "asOf": "2023-12-31",
           "period": "2023",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS?locations=EG",
-          "fetchedAt": "2026-11-22T14:13:40.375Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         },
         {
-          "value": -5.68596234093522,
+          "value": -5.68596233493642,
           "unit": "% of GDP",
           "asOf": "2024-12-31",
           "period": "2024",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS?locations=EG",
-          "fetchedAt": "2026-11-22T14:13:40.375Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         },
         {
-          "value": -3.81547628555514,
+          "value": -3.81547627290696,
           "unit": "% of GDP",
           "asOf": "2025-12-31",
           "period": "2025",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS?locations=EG",
-          "fetchedAt": "2026-11-22T14:13:40.375Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         }
       ],
       "alternatives": []
@@ -4045,13 +4072,13 @@
           "fetchedAt": "2026-11-22T14:13:40.375Z"
         },
         {
-          "value": 19.8200284513845,
+          "value": 19.8216826016475,
           "unit": "% of GDP",
           "asOf": "2025-12-31",
           "period": "2025",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=EG",
-          "fetchedAt": "2026-11-22T14:13:40.375Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         }
       ],
       "alternatives": []

@@ -1,7 +1,7 @@
 {
   "source": "World Bank IDS",
   "sourceUrl": "https://www.worldbank.org/en/programs/debt-statistics/ids",
-  "fetchedAt": "2026-12-16T14:26:01.846Z",
+  "fetchedAt": "2026-12-17T09:54:11.535Z",
   "composition": [
     {
       "id": "multilateral",
@@ -22,12 +22,6 @@
       "period": "2025"
     },
     {
-      "id": "commercial",
-      "label": "Commercial banks (PPG)",
-      "value": 4214167550,
-      "period": "2025"
-    },
-    {
       "id": "imf_credit",
       "label": "Use of IMF credit",
       "value": 2723858930.2,
@@ -42,7 +36,7 @@
     {
       "id": "residual",
       "label": "Other (residual)",
-      "value": 1597933935.5,
+      "value": 5812101485.5,
       "period": "2025"
     }
   ],
@@ -66,7 +60,7 @@
       "format": "usd"
     },
     "reserves_pct": {
-      "value": 10.3544942459446,
+      "value": 10.3271174632762,
       "period": "2024",
       "label": "Reserves / external debt",
       "format": "pct"
@@ -172,21 +166,9 @@
       "period": "2025"
     },
     {
-      "group": "Commercial banks (PPG)",
-      "name": "United States",
-      "value": 2156037275,
-      "period": "2025"
-    },
-    {
       "group": "Bonds (PPG)",
       "name": "Bondholders",
       "value": 1000000000,
-      "period": "2025"
-    },
-    {
-      "group": "Commercial banks (PPG)",
-      "name": "Japan",
-      "value": 511617700,
       "period": "2025"
     },
     {
@@ -196,27 +178,39 @@
       "period": "2025"
     },
     {
-      "group": "Commercial banks (PPG)",
-      "name": "Switzerland",
-      "value": 454617000,
-      "period": "2025"
-    },
-    {
       "group": "Multilateral (PPG)",
       "name": "International Fund for Agricultural Dev.",
       "value": 432131548.8,
       "period": "2025"
     },
     {
-      "group": "Commercial banks (PPG)",
-      "name": "Italy",
-      "value": 399500000,
+      "group": "Bilateral (PPG)",
+      "name": "India",
+      "value": 290639000,
       "period": "2025"
     },
     {
       "group": "Bilateral (PPG)",
-      "name": "India",
-      "value": 290639000,
+      "name": "Italy",
+      "value": 276973450,
+      "period": "2025"
+    },
+    {
+      "group": "Bilateral (PPG)",
+      "name": "Libya",
+      "value": 237287000,
+      "period": "2025"
+    },
+    {
+      "group": "Bilateral (PPG)",
+      "name": "France",
+      "value": 232536025,
+      "period": "2025"
+    },
+    {
+      "group": "Multilateral (PPG)",
+      "name": "European Investment Bank",
+      "value": 178328575,
       "period": "2025"
     }
   ]

@@ -3076,6 +3076,15 @@
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2?locations=KE",
           "fetchedAt": "2026-11-22T14:13:40.375Z"
+        },
+        {
+          "value": 136.254170317284,
+          "unit": "per 100 people",
+          "asOf": "2025-12-31",
+          "period": "2025",
+          "source": "World Bank WDI",
+          "sourceUrl": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2?locations=KE",
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         }
       ],
       "alternatives": []

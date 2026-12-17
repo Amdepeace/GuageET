@@ -123,31 +123,31 @@
           "fetchedAt": "2026-11-11T12:10:35.448Z"
         },
         {
-          "value": -29.4332716274387,
+          "value": -29.4332718325149,
           "unit": "% y/y",
           "asOf": "2023-12-31",
           "period": "2023",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SD",
-          "fetchedAt": "2026-11-11T12:10:35.448Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         },
         {
-          "value": -13.9643378424022,
+          "value": -13.9643375197179,
           "unit": "% y/y",
           "asOf": "2024-12-31",
           "period": "2024",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SD",
-          "fetchedAt": "2026-11-11T12:10:35.448Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         },
         {
-          "value": 3.06427942935869,
+          "value": 3.06427934232549,
           "unit": "% y/y",
           "asOf": "2025-12-31",
           "period": "2025",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SD",
-          "fetchedAt": "2026-11-11T12:10:35.448Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         }
       ],
       "alternatives": []

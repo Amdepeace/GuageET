@@ -2614,13 +2614,13 @@
       "country": "ETH",
       "history": [
         {
-          "value": 48.3549726348554,
+          "value": 48.3549728393555,
           "unit": "% of people 15+",
           "asOf": "2013-12-31",
           "period": "2013",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ET",
-          "fetchedAt": "2026-11-22T14:13:40.375Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         },
         {
           "value": 47.4900016784668,
@@ -2657,6 +2657,15 @@
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ET",
           "fetchedAt": "2026-11-22T14:13:40.375Z"
+        },
+        {
+          "value": 58.2400016784668,
+          "unit": "% of people 15+",
+          "asOf": "2024-12-31",
+          "period": "2024",
+          "source": "World Bank WDI",
+          "sourceUrl": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=ET",
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         }
       ],
       "alternatives": []
@@ -3074,6 +3083,15 @@
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2?locations=ET",
           "fetchedAt": "2026-11-22T14:13:40.375Z"
+        },
+        {
+          "value": 59.994548986344,
+          "unit": "per 100 people",
+          "asOf": "2025-12-31",
+          "period": "2025",
+          "source": "World Bank WDI",
+          "sourceUrl": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2?locations=ET",
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         }
       ],
       "alternatives": []
@@ -3511,13 +3529,13 @@
           "fetchedAt": "2026-11-22T14:13:40.375Z"
         },
         {
-          "value": 932.729352775179,
+          "value": 932.729354571255,
           "unit": "current US$",
           "asOf": "2025-12-31",
           "period": "2025",
           "source": "World Bank WDI",
           "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=ET",
-          "fetchedAt": "2026-11-22T14:13:40.375Z"
+          "fetchedAt": "2026-12-17T09:49:26.019Z"
         }
       ],
       "alternatives": []

@@ -1,7 +1,7 @@
 {
   "source": "Radio Browser directory",
   "sourceUrl": "https://www.radio-browser.info/",
-  "fetchedAt": "2026-12-16T14:27:09.754Z",
+  "fetchedAt": "2026-12-17T10:04:59.068Z",
   "available": true,
   "note": "Station list and stream addresses come from the Radio Browser community directory, which health-checks each stream; a stream can still be down or blocked for you. Audio plays straight from each station's own stream host. This dashboard is not affiliated with any station.",
   "stations": [
@@ -61,17 +61,6 @@
       "lastCheck": "2026-12-15"
     },
     {
-      "id": "5c0d053a-f28f-45dd-97cc-06d85209cdda",
-      "name": "TIRITA 97.6 FM",
-      "url": "https://stream.zeno.fm/x751reg18zhvv",
-      "codec": "MP3",
-      "bitrate": 128,
-      "language": "",
-      "tags": "",
-      "homepage": "https://stream.zeno.fm/x751reg18zhvv",
-      "lastCheck": "2026-12-15"
-    },
-    {
       "id": "1711b4da-1e44-49c1-98be-a690d8decacb",
       "name": "Tizta ትዝታ FM",
       "url": "https://stream.zeno.fm/55nlq5yzqlftv",
@@ -80,6 +69,17 @@
       "language": "amharic",
       "tags": "ambient,ethiopia,slow,tizta",
       "homepage": "https://zeno.fm/radio/tizita-fm/",
+      "lastCheck": "2026-12-15"
+    },
+    {
+      "id": "5c0d053a-f28f-45dd-97cc-06d85209cdda",
+      "name": "TIRITA 97.6 FM",
+      "url": "https://stream.zeno.fm/x751reg18zhvv",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "",
+      "tags": "",
+      "homepage": "https://stream.zeno.fm/x751reg18zhvv",
       "lastCheck": "2026-12-15"
     },
     {
@@ -94,14 +94,14 @@
       "lastCheck": "2026-12-15"
     },
     {
-      "id": "5188257a-5ae1-4294-b6b5-479caae85f31",
-      "name": "Addis Music",
-      "url": "https://stream.zeno.fm/umguj2baxdctv",
+      "id": "dbabf997-a292-4112-9cf8-308ba92ff2fa",
+      "name": "EBC Radio 104.7 Addis Abeba",
+      "url": "https://stream-25.zeno.fm/2xguamap7yzuv",
       "codec": "MP3",
       "bitrate": 128,
-      "language": "amharic",
-      "tags": "ethiopia,music",
-      "homepage": "https://zeno.fm/radio/addis-music/",
+      "language": "arabic,english,french",
+      "tags": "music",
+      "homepage": "https://ebc.et/",
       "lastCheck": "2026-12-16"
     },
     {
@@ -127,14 +127,14 @@
       "lastCheck": "2026-12-15"
     },
     {
-      "id": "dbabf997-a292-4112-9cf8-308ba92ff2fa",
-      "name": "EBC Radio 104.7 Addis Abeba",
-      "url": "https://stream-25.zeno.fm/2xguamap7yzuv",
+      "id": "5188257a-5ae1-4294-b6b5-479caae85f31",
+      "name": "Addis Music",
+      "url": "https://stream.zeno.fm/umguj2baxdctv",
       "codec": "MP3",
       "bitrate": 128,
-      "language": "arabic,english,french",
-      "tags": "music",
-      "homepage": "https://ebc.et/",
+      "language": "amharic",
+      "tags": "ethiopia,music",
+      "homepage": "https://zeno.fm/radio/addis-music/",
       "lastCheck": "2026-12-16"
     },
     {
@@ -171,17 +171,6 @@
       "lastCheck": "2026-12-15"
     },
     {
-      "id": "05ac2e34-a4a2-4719-bd85-05b7a54aeacf",
-      "name": "YeneVibe Radio",
-      "url": "https://stream.zeno.fm/5mz3qqftsnhvv",
-      "codec": "MP3",
-      "bitrate": 128,
-      "language": "amharic",
-      "tags": "amharic,ethiopia,music,public radio",
-      "homepage": "https://radio.yenevibe.com/",
-      "lastCheck": "2026-12-16"
-    },
-    {
       "id": "9192cd80-b402-4b63-b265-066d065b8659",
       "name": "Taem Radio ጣዕም ሬድዮ",
       "url": "https://stream.zeno.fm/ffg8htkh1k0uv",
@@ -190,6 +179,17 @@
       "language": "amharic",
       "tags": "",
       "homepage": "https://www.taemmedia.com/",
+      "lastCheck": "2026-12-16"
+    },
+    {
+      "id": "05ac2e34-a4a2-4719-bd85-05b7a54aeacf",
+      "name": "YeneVibe Radio",
+      "url": "https://stream.zeno.fm/5mz3qqftsnhvv",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "amharic",
+      "tags": "amharic,ethiopia,music,public radio",
+      "homepage": "https://radio.yenevibe.com/",
       "lastCheck": "2026-12-16"
     },
     {
@@ -215,17 +215,6 @@
       "lastCheck": "2026-12-15"
     },
     {
-      "id": "5aa5f282-7346-4c61-af25-dbc61118df36",
-      "name": "Agelgl Radio",
-      "url": "https://stream.zeno.fm/bcvugxneddmtv",
-      "codec": "MP3",
-      "bitrate": 128,
-      "language": "amharic,english,oromo",
-      "tags": "africa,et,ethiopia",
-      "homepage": "",
-      "lastCheck": "2026-12-15"
-    },
-    {
       "id": "448a7bdc-29b1-4953-b134-1e8ae5a087c6",
       "name": "Jano FM",
       "url": "https://stream-54.zeno.fm/1cyn1as4v68uv?zs=6ALEcBPQR5Wq6_T-zr8TDw",
@@ -235,6 +224,17 @@
       "tags": "african music",
       "homepage": "https://zeno.fm/radio/jano-fm/",
       "lastCheck": "2026-12-16"
+    },
+    {
+      "id": "5aa5f282-7346-4c61-af25-dbc61118df36",
+      "name": "Agelgl Radio",
+      "url": "https://stream.zeno.fm/bcvugxneddmtv",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "amharic,english,oromo",
+      "tags": "africa,et,ethiopia",
+      "homepage": "",
+      "lastCheck": "2026-12-15"
     },
     {
       "id": "9aa076a5-5ba5-4bbe-884a-985ae6341a68",

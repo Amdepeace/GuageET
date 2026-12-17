@@ -1,7 +1,7 @@
 {
   "source": "World Bank WDI",
   "sourceUrl": "https://data.worldbank.org/",
-  "fetchedAt": "2026-12-16T14:22:57.571Z",
+  "fetchedAt": "2026-12-17T09:50:41.186Z",
   "countries": {
     "AFE": {
       "population": {
@@ -13,7 +13,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.74,
+        "value": 3.78,
         "year": "2025"
       },
       "gdp_pc": {
@@ -33,7 +33,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 30.4,
+        "value": 34.3,
         "year": "2025"
       },
       "electricity": {
@@ -51,7 +51,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.6,
+        "value": 4.67,
         "year": "2025"
       },
       "gdp_pc": {
@@ -71,7 +71,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 42.4,
+        "value": 44.3,
         "year": "2025"
       },
       "electricity": {
@@ -89,7 +89,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.68,
+        "value": 4.13,
         "year": "2025"
       },
       "gdp_pc": {
@@ -108,6 +108,10 @@
         "value": 9.19,
         "year": "2025"
       },
+      "internet": {
+        "value": 71.5,
+        "year": "2025"
+      },
       "electricity": {
         "value": 92.17,
         "year": "2024"
@@ -123,7 +127,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 7.98,
+        "value": 7.41,
         "year": "2025"
       },
       "gdp_pc": {
@@ -142,6 +146,10 @@
         "value": 7.55,
         "year": "2025"
       },
+      "internet": {
+        "value": 85,
+        "year": "2025"
+      },
       "electricity": {
         "value": 98.43,
         "year": "2024"
@@ -157,7 +165,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.37,
+        "value": 2.51,
         "year": "2025"
       },
       "gdp_pc": {
@@ -176,6 +184,10 @@
         "value": 4.14,
         "year": "2025"
       },
+      "internet": {
+        "value": 89.9,
+        "year": "2025"
+      },
       "electricity": {
         "value": 100,
         "year": "2024"
@@ -191,7 +203,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.37,
+        "value": 4.57,
         "year": "2025"
       },
       "gdp_pc": {
@@ -210,6 +222,10 @@
         "value": 5.15,
         "year": "2025"
       },
+      "internet": {
+        "value": 69.9,
+        "year": "2025"
+      },
       "electricity": {
         "value": 96.09,
         "year": "2024"
@@ -225,7 +241,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4,
+        "value": 4.02,
         "year": "2025"
       },
       "gdp_pc": {
@@ -245,7 +261,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 88.4,
+        "value": 86.5,
         "year": "2025"
       },
       "electricity": {
@@ -283,7 +299,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 88.1,
+        "value": 86,
         "year": "2025"
       },
       "electricity": {
@@ -321,7 +337,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 88.9,
+        "value": 86.9,
         "year": "2025"
       },
       "electricity": {
@@ -339,7 +355,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.41,
+        "value": 1.23,
         "year": "2025"
       },
       "gdp_pc": {
@@ -358,6 +374,10 @@
         "value": 6.28,
         "year": "2025"
       },
+      "internet": {
+        "value": 92.4,
+        "year": "2025"
+      },
       "electricity": {
         "value": 100,
         "year": "2024"
@@ -373,7 +393,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.7,
+        "value": 1.62,
         "year": "2025"
       },
       "gdp_pc": {
@@ -393,7 +413,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 92.4,
+        "value": 91.5,
         "year": "2025"
       },
       "electricity": {
@@ -411,7 +431,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.2,
+        "value": 4.36,
         "year": "2025"
       },
       "gdp_pc": {
@@ -431,7 +451,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 87.5,
+        "value": 86.8,
         "year": "2025"
       },
       "electricity": {
@@ -449,7 +469,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.84,
+        "value": 2.96,
         "year": "2025"
       },
       "gdp_pc": {
@@ -469,7 +489,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 90.8,
+        "value": 89.9,
         "year": "2025"
       },
       "electricity": {
@@ -487,7 +507,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.54,
+        "value": 1.4,
         "year": "2025"
       },
       "gdp_pc": {
@@ -506,6 +526,10 @@
         "value": 5.93,
         "year": "2025"
       },
+      "internet": {
+        "value": 92.3,
+        "year": "2025"
+      },
       "electricity": {
         "value": 100,
         "year": "2024"
@@ -521,7 +545,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.73,
+        "value": 2.38,
         "year": "2025"
       },
       "gdp_pc": {
@@ -540,6 +564,10 @@
         "value": 5.34,
         "year": "2025"
       },
+      "internet": {
+        "value": 46.1,
+        "year": "2025"
+      },
       "electricity": {
         "value": 64.1,
         "year": "2024"
@@ -555,7 +583,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 5.83,
+        "value": 5.92,
         "year": "2025"
       },
       "gdp_pc": {
@@ -574,6 +602,10 @@
         "value": 4.14,
         "year": "2025"
       },
+      "internet": {
+        "value": 34.4,
+        "year": "2025"
+      },
       "electricity": {
         "value": 52.48,
         "year": "2024"
@@ -589,7 +621,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.31,
+        "value": 4.37,
         "year": "2025"
       },
       "gdp_pc": {
@@ -609,7 +641,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 82.7,
+        "value": 81.6,
         "year": "2025"
       },
       "electricity": {
@@ -627,7 +659,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.34,
+        "value": 4.41,
         "year": "2025"
       },
       "gdp_pc": {
@@ -647,7 +679,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 70.3,
+        "value": 71.2,
         "year": "2025"
       },
       "electricity": {
@@ -665,7 +697,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.58,
+        "value": 4.7,
         "year": "2025"
       },
       "gdp_pc": {
@@ -685,7 +717,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 44.2,
+        "value": 53.9,
         "year": "2025"
       },
       "electricity": {
@@ -703,7 +735,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.87,
+        "value": 4.95,
         "year": "2025"
       },
       "gdp_pc": {
@@ -723,7 +755,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 36.1,
+        "value": 39.9,
         "year": "2025"
       },
       "electricity": {
@@ -741,7 +773,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.73,
+        "value": 4.83,
         "year": "2025"
       },
       "gdp_pc": {
@@ -761,7 +793,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 38.9,
+        "value": 44.8,
         "year": "2025"
       },
       "electricity": {
@@ -779,7 +811,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.45,
+        "value": 4.41,
         "year": "2025"
       },
       "gdp_pc": {
@@ -796,6 +828,10 @@
       },
       "unemployment": {
         "value": 4.5,
+        "year": "2025"
+      },
+      "internet": {
+        "value": 89.6,
         "year": "2025"
       },
       "electricity": {
@@ -833,7 +869,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 83.7,
+        "value": 82.7,
         "year": "2025"
       },
       "electricity": {
@@ -871,7 +907,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 83.6,
+        "value": 82.3,
         "year": "2025"
       },
       "electricity": {
@@ -889,7 +925,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.36,
+        "value": 2.35,
         "year": "2025"
       },
       "gdp_pc": {
@@ -909,7 +945,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 83.9,
+        "value": 83,
         "year": "2025"
       },
       "electricity": {
@@ -927,7 +963,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.3,
+        "value": 4.4,
         "year": "2025"
       },
       "gdp_pc": {
@@ -947,7 +983,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 33.7,
+        "value": 37.1,
         "year": "2025"
       },
       "electricity": {
@@ -965,7 +1001,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.53,
+        "value": 4.6,
         "year": "2025"
       },
       "gdp_pc": {
@@ -984,6 +1020,10 @@
         "value": 4.89,
         "year": "2025"
       },
+      "internet": {
+        "value": 70.2,
+        "year": "2025"
+      },
       "electricity": {
         "value": 90.26,
         "year": "2024"
@@ -999,7 +1039,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.74,
+        "value": 3.43,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1019,7 +1059,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 63.7,
+        "value": 71.3,
         "year": "2025"
       },
       "electricity": {
@@ -1037,7 +1077,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2,
+        "value": 2.57,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1057,7 +1097,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 0,
+        "value": 68.8,
         "year": "2025"
       },
       "electricity": {
@@ -1075,7 +1115,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.98,
+        "value": 2.56,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1095,7 +1135,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 60.2,
+        "value": 68.7,
         "year": "2025"
       },
       "electricity": {
@@ -1113,7 +1153,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.52,
+        "value": 4.59,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1132,6 +1172,10 @@
         "value": 4.88,
         "year": "2025"
       },
+      "internet": {
+        "value": 75.4,
+        "year": "2025"
+      },
       "electricity": {
         "value": 95.44,
         "year": "2024"
@@ -1147,7 +1191,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.13,
+        "value": 2.14,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1167,7 +1211,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 95.6,
+        "value": 92.2,
         "year": "2025"
       },
       "electricity": {
@@ -1185,7 +1229,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.77,
+        "value": 1.75,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1204,6 +1248,10 @@
         "value": 4.93,
         "year": "2025"
       },
+      "internet": {
+        "value": 90.7,
+        "year": "2025"
+      },
       "electricity": {
         "value": 99.92,
         "year": "2024"
@@ -1219,7 +1267,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.88,
+        "value": 3.34,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1238,6 +1286,10 @@
         "value": 8.59,
         "year": "2025"
       },
+      "internet": {
+        "value": 76.6,
+        "year": "2025"
+      },
       "electricity": {
         "value": 94.54,
         "year": "2024"
@@ -1253,7 +1305,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.32,
+        "value": 3.16,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1272,6 +1324,10 @@
         "value": 3.52,
         "year": "2025"
       },
+      "internet": {
+        "value": 54.1,
+        "year": "2025"
+      },
       "electricity": {
         "value": 88.27,
         "year": "2024"
@@ -1287,7 +1343,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.65,
+        "value": 1.66,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1306,6 +1362,10 @@
         "value": 4.7,
         "year": "2025"
       },
+      "internet": {
+        "value": 91.5,
+        "year": "2025"
+      },
       "electricity": {
         "value": 100,
         "year": "2024"
@@ -1321,7 +1381,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.57,
+        "value": 3.74,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1340,6 +1400,10 @@
         "value": 4.54,
         "year": "2025"
       },
+      "internet": {
+        "value": 37.3,
+        "year": "2025"
+      },
       "electricity": {
         "value": 54.32,
         "year": "2024"
@@ -1355,7 +1419,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.39,
+        "value": 4.67,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1375,7 +1439,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 0,
+        "value": 75.5,
         "year": "2025"
       },
       "electricity": {
@@ -1393,7 +1457,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 7.12,
+        "value": 7.35,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1413,7 +1477,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 67.8,
+        "value": 68.5,
         "year": "2025"
       },
       "electricity": {
@@ -1431,7 +1495,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 7.12,
+        "value": 7.35,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1451,7 +1515,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 67.8,
+        "value": 68.5,
         "year": "2025"
       },
       "electricity": {
@@ -1469,7 +1533,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.14,
+        "value": 4.2,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1489,7 +1553,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 35.7,
+        "value": 38.3,
         "year": "2025"
       },
       "electricity": {
@@ -1507,7 +1571,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.14,
+        "value": 4.2,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1527,7 +1591,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 36.5,
+        "value": 38.3,
         "year": "2025"
       },
       "electricity": {
@@ -1545,7 +1609,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.14,
+        "value": 4.2,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1565,7 +1629,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 35.2,
+        "value": 38.3,
         "year": "2025"
       },
       "electricity": {
@@ -1583,7 +1647,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.92,
+        "value": 2.95,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1603,7 +1667,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 73.6,
+        "value": 74.1,
         "year": "2025"
       },
       "electricity": {
@@ -1659,7 +1723,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.79,
+        "value": 3.66,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1829,7 +1893,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 5,
+        "value": 2.07,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1863,7 +1927,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.37,
+        "value": 4.48,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1901,7 +1965,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 7.2,
+        "value": 7.1,
         "year": "2025"
       },
       "gdp_pc": {
@@ -1921,7 +1985,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 81.34,
+        "value": 83.43,
         "year": "2024"
       },
       "electricity": {
@@ -1939,8 +2003,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": 6.81,
-        "year": "2024"
+        "value": 3.37,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 38591,
@@ -1965,7 +2029,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.35,
+        "value": 1.58,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2003,7 +2067,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 0.62,
+        "value": 0.67,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2079,8 +2143,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": 3.38,
-        "year": "2024"
+        "value": 3.8,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 39455,
@@ -2193,7 +2257,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.7,
+        "value": 2.75,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2251,8 +2315,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 94.26,
-        "year": "2024"
+        "value": 95.53,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -2289,8 +2353,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 95.78,
-        "year": "2024"
+        "value": 96.46,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -2307,7 +2371,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.75,
+        "value": 2.92,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2383,8 +2447,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": 1.89,
-        "year": "2024"
+        "value": 0.59,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 142250,
@@ -2409,7 +2473,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 8.01,
+        "value": 8.52,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2485,7 +2549,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.13,
+        "value": 2.43,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2505,8 +2569,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 86.1,
-        "year": "2024"
+        "value": 90.11,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -2581,8 +2645,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 84.46,
-        "year": "2024"
+        "value": 84.92,
+        "year": "2025"
       },
       "electricity": {
         "value": 99.8,
@@ -2617,7 +2681,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 0.67,
+        "value": 0.98,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2655,7 +2719,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.1,
+        "value": 3.02,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2675,8 +2739,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 82.44,
-        "year": "2024"
+        "value": 79.68,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -2731,7 +2795,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.24,
+        "value": 4.26,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2845,7 +2909,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.2,
+        "value": 3.46,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2883,7 +2947,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.74,
+        "value": 1.85,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2921,8 +2985,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": 3.76,
-        "year": "2024"
+        "value": 3.22,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 104293,
@@ -2947,7 +3011,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.5,
+        "value": 5.51,
         "year": "2025"
       },
       "gdp_pc": {
@@ -2985,7 +3049,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 5.59,
+        "value": 5.91,
         "year": "2025"
       },
       "gdp_pc": {
@@ -3111,7 +3175,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 91.6,
+        "value": 91.8,
         "year": "2025"
       },
       "electricity": {
@@ -3129,7 +3193,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.64,
+        "value": 2.57,
         "year": "2025"
       },
       "gdp_pc": {
@@ -3167,7 +3231,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.75,
+        "value": 3.7,
         "year": "2025"
       },
       "gdp_pc": {
@@ -3205,7 +3269,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 5.76,
+        "value": 5.71,
         "year": "2025"
       },
       "gdp_pc": {
@@ -3301,8 +3365,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 87.17,
-        "year": "2024"
+        "value": 89.95,
+        "year": "2025"
       },
       "electricity": {
         "value": 99.8,
@@ -3357,7 +3421,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.4,
+        "value": 3.54,
         "year": "2025"
       },
       "gdp_pc": {
@@ -3377,8 +3441,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 83.63,
-        "year": "2024"
+        "value": 85.9,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -3433,8 +3497,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": 5.03,
-        "year": "2024"
+        "value": 5.13,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 22833,
@@ -3459,7 +3523,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.77,
+        "value": 4.79,
         "year": "2025"
       },
       "gdp_pc": {
@@ -3517,8 +3581,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 87.69,
-        "year": "2024"
+        "value": 88.47,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -3535,7 +3599,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.93,
+        "value": 3.45,
         "year": "2025"
       },
       "gdp_pc": {
@@ -3573,7 +3637,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 6.5,
+        "value": 4.85,
         "year": "2025"
       },
       "gdp_pc": {
@@ -3611,7 +3675,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.05,
+        "value": 3.72,
         "year": "2025"
       },
       "gdp_pc": {
@@ -3703,8 +3767,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 77.17,
-        "year": "2024"
+        "value": 80.07,
+        "year": "2025"
       },
       "electricity": {
         "value": 98.5,
@@ -3779,8 +3843,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 66.48,
-        "year": "2024"
+        "value": 82.24,
+        "year": "2025"
       },
       "electricity": {
         "value": 98.7,
@@ -3861,7 +3925,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 0.58,
+        "value": 1.28,
         "year": "2025"
       },
       "gdp_pc": {
@@ -3899,7 +3963,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.19,
+        "value": 4.84,
         "year": "2025"
       },
       "gdp_pc": {
@@ -3975,8 +4039,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": 0.84,
-        "year": "2024"
+        "value": 1.94,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 74175,
@@ -4001,7 +4065,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.2,
+        "value": 2.52,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4039,7 +4103,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 0.17,
+        "value": 0.84,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4059,8 +4123,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 93.72,
-        "year": "2024"
+        "value": 94.13,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -4077,7 +4141,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 0.84,
+        "value": 0.8,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4097,8 +4161,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 88.65,
-        "year": "2024"
+        "value": 89.59,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -4115,8 +4179,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": 1.13,
-        "year": "2024"
+        "value": 1.2,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 22440,
@@ -4145,7 +4209,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.47,
+        "value": 3.23,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4183,7 +4247,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 5.89,
+        "value": 5.73,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4203,7 +4267,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 49.49,
+        "value": 57.1,
         "year": "2024"
       },
       "electricity": {
@@ -4221,7 +4285,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 7.46,
+        "value": 8.44,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4259,7 +4323,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 0.24,
+        "value": 0.23,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4279,8 +4343,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 93.5,
-        "year": "2024"
+        "value": 94.58,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -4369,8 +4433,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 86.27,
-        "year": "2024"
+        "value": 89.15,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -4413,7 +4477,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.41,
+        "value": 5.8,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4515,7 +4579,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 7.45,
+        "value": 7.27,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4553,7 +4617,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 5.82,
+        "value": 5.74,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4591,7 +4655,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 19.34,
+        "value": 19.31,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4705,7 +4769,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.49,
+        "value": 3.61,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4759,8 +4823,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 93.78,
-        "year": "2024"
+        "value": 92.8,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -4777,7 +4841,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.28,
+        "value": 1.09,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4815,7 +4879,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 7.57,
+        "value": 7.82,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4873,8 +4937,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 72.78,
-        "year": "2024"
+        "value": 77.63,
+        "year": "2025"
       },
       "electricity": {
         "value": 99.9,
@@ -4891,7 +4955,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": -2.83,
+        "value": -0.98,
         "year": "2025"
       },
       "gdp_pc": {
@@ -4967,7 +5031,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 12.34,
+        "value": 7.97,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5031,7 +5095,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.93,
+        "value": 3.49,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5069,7 +5133,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 0.54,
+        "value": 0.62,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5089,8 +5153,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 89.22,
-        "year": "2024"
+        "value": 90.32,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -5107,7 +5171,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 0.08,
+        "value": 0.2,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5297,7 +5361,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.22,
+        "value": 5.27,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5353,7 +5417,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.01,
+        "value": 1.14,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5373,8 +5437,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 97.9,
-        "year": "2024"
+        "value": 96.09,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -5391,7 +5455,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.59,
+        "value": 3.78,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5493,7 +5557,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.54,
+        "value": 4.83,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5531,7 +5595,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.14,
+        "value": 2.44,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5551,8 +5615,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 92.71,
-        "year": "2024"
+        "value": 94.43,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -5569,8 +5633,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": -7.08,
-        "year": "2024"
+        "value": 4.22,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 4473,
@@ -5607,7 +5671,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.98,
+        "value": 3.87,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5645,7 +5709,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 5.02,
+        "value": 5.05,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5683,7 +5747,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 13.37,
+        "value": 15.87,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5747,7 +5811,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.92,
+        "value": 3,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5823,7 +5887,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.67,
+        "value": 3.92,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5895,7 +5959,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.89,
+        "value": 2.46,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5933,7 +5997,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 5.17,
+        "value": 5.15,
         "year": "2025"
       },
       "gdp_pc": {
@@ -5953,8 +6017,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 98.02,
-        "year": "2024"
+        "value": 98.28,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -5971,7 +6035,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 6.31,
+        "value": 6.32,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6047,7 +6111,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.96,
+        "value": 4.72,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6085,7 +6149,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.28,
+        "value": 1.81,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6119,7 +6183,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.03,
+        "value": 3.56,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6157,7 +6221,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.15,
+        "value": 3.51,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6195,7 +6259,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 0.56,
+        "value": 0.5,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6233,7 +6297,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.06,
+        "value": 2.08,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6305,8 +6369,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": 8.51,
-        "year": "2024"
+        "value": 1.75,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 288002,
@@ -6377,7 +6441,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.74,
+        "value": 3.33,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6397,8 +6461,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 88.88,
-        "year": "2024"
+        "value": 94.11,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -6415,7 +6479,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.6,
+        "value": 4.86,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6435,7 +6499,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 91.2,
+        "value": 91.18,
         "year": "2024"
       },
       "electricity": {
@@ -6453,7 +6517,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": -0.52,
+        "value": -0.17,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6639,7 +6703,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.78,
+        "value": 1.56,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6677,8 +6741,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": -13.5,
-        "year": "2024"
+        "value": 0.7,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 29213,
@@ -6783,7 +6847,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 7.01,
+        "value": 6.89,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6803,8 +6867,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 15.56,
-        "year": "2024"
+        "value": 39.47,
+        "year": "2025"
       },
       "electricity": {
         "value": 21.3,
@@ -6859,7 +6923,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.49,
+        "value": 3.85,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6961,7 +7025,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.4,
+        "value": 2.32,
         "year": "2025"
       },
       "gdp_pc": {
@@ -6999,7 +7063,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.7,
+        "value": 3.74,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7037,7 +7101,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 6.29,
+        "value": 5.96,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7071,7 +7135,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.35,
+        "value": 4.37,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7109,7 +7173,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 5.64,
+        "value": 6.21,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7167,8 +7231,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 81.58,
-        "year": "2024"
+        "value": 85.36,
+        "year": "2025"
       },
       "electricity": {
         "value": 99.8,
@@ -7261,7 +7325,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.57,
+        "value": 3.83,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7281,8 +7345,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 88.58,
-        "year": "2024"
+        "value": 89.65,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -7299,7 +7363,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.86,
+        "value": 1.88,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7319,8 +7383,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 88.49,
-        "year": "2024"
+        "value": 89.45,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -7371,7 +7435,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.9,
+        "value": 1.87,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7409,7 +7473,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 0.68,
+        "value": 0.76,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7429,8 +7493,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 91.29,
-        "year": "2024"
+        "value": 93.15,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -7467,8 +7531,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 94.36,
-        "year": "2024"
+        "value": 95.57,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -7629,7 +7693,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 4.5,
+        "value": 4.59,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7667,7 +7731,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 6.68,
+        "value": 6.47,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7687,7 +7751,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 60.12,
+        "value": 62.26,
         "year": "2024"
       },
       "electricity": {
@@ -7705,7 +7769,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.03,
+        "value": 2.15,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7725,8 +7789,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 87.69,
-        "year": "2024"
+        "value": 90.04,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -7835,8 +7899,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 94.38,
-        "year": "2024"
+        "value": 97.37,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -7853,7 +7917,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.4,
+        "value": 3.5,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7917,7 +7981,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.06,
+        "value": 1.54,
         "year": "2025"
       },
       "gdp_pc": {
@@ -7937,8 +8001,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 90.76,
-        "year": "2024"
+        "value": 91.57,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -7993,7 +8057,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.99,
+        "value": 3.08,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8031,7 +8095,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.11,
+        "value": 0.95,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8091,7 +8155,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.82,
+        "value": 2.59,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8111,8 +8175,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 95.76,
-        "year": "2024"
+        "value": 96.31,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -8149,7 +8213,7 @@
         "year": "2025"
       },
       "internet": {
-        "value": 54.59,
+        "value": 49.9,
         "year": "2024"
       },
       "electricity": {
@@ -8167,7 +8231,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.69,
+        "value": 2.12,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8265,7 +8329,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.39,
+        "value": 1.21,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8337,7 +8401,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.79,
+        "value": 4.01,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8375,7 +8439,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.54,
+        "value": 1.4,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8523,7 +8587,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 5.85,
+        "value": 5.94,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8581,8 +8645,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 90.87,
-        "year": "2024"
+        "value": 92.26,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -8599,7 +8663,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 6.98,
+        "value": 6.92,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8675,7 +8739,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 2.8,
+        "value": 4.41,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8713,7 +8777,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": -0.79,
+        "value": -0.49,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8771,8 +8835,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 76.5,
-        "year": "2024"
+        "value": 77.7,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -8789,7 +8853,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.6,
+        "value": 3.74,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8861,8 +8925,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": 5.64,
-        "year": "2024"
+        "value": 4.4,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 37507,
@@ -8891,7 +8955,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.64,
+        "value": 5.26,
         "year": "2025"
       },
       "gdp_pc": {
@@ -8997,8 +9061,8 @@
         "year": "2024"
       },
       "gdp_growth": {
-        "value": 3.99,
-        "year": "2024"
+        "value": 6.23,
+        "year": "2025"
       },
       "gdp_pc": {
         "value": 50274,
@@ -9018,7 +9082,7 @@
       },
       "internet": {
         "value": 100,
-        "year": "2024"
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -9035,7 +9099,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 1.39,
+        "value": 1.31,
         "year": "2025"
       },
       "gdp_pc": {
@@ -9149,7 +9213,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 7.7,
+        "value": 7.83,
         "year": "2025"
       },
       "gdp_pc": {
@@ -9187,7 +9251,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.05,
+        "value": 3.66,
         "year": "2025"
       },
       "gdp_pc": {
@@ -9279,8 +9343,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 84.15,
-        "year": "2024"
+        "value": 87.12,
+        "year": "2025"
       },
       "electricity": {
         "value": 100,
@@ -9387,7 +9451,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 3.76,
+        "value": 5.39,
         "year": "2025"
       },
       "gdp_pc": {
@@ -9407,8 +9471,8 @@
         "year": "2025"
       },
       "internet": {
-        "value": 17.1,
-        "year": "2024"
+        "value": 29.7,
+        "year": "2025"
       },
       "electricity": {
         "value": 53.6,
@@ -9425,7 +9489,7 @@
         "year": "2025"
       },
       "gdp_growth": {
-        "value": 8.11,
+        "value": 8.29,
         "year": "2025"
       },
       "gdp_pc": {
