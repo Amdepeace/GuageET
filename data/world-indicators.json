@@ -1,7 +1,7 @@
 {
   "source": "World Bank WDI",
   "sourceUrl": "https://data.worldbank.org/",
-  "fetchedAt": "2026-12-17T09:50:41.186Z",
+  "fetchedAt": "2026-12-18T09:36:09.320Z",
   "countries": {
     "AFE": {
       "population": {
@@ -9,7 +9,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1358694050873,
+        "value": 1390156525959,
         "year": "2025"
       },
       "gdp_growth": {
@@ -17,7 +17,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1722,
+        "value": 1762,
         "year": "2025"
       },
       "life_exp": {
@@ -47,7 +47,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 852526995230,
+        "value": 881511782172,
         "year": "2025"
       },
       "gdp_growth": {
@@ -55,7 +55,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1600,
+        "value": 1654,
         "year": "2025"
       },
       "life_exp": {
@@ -81,11 +81,11 @@
     },
     "ARB": {
       "population": {
-        "value": 503356133,
+        "value": 503371622,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 3797527236195,
+        "value": 3844674916194,
         "year": "2025"
       },
       "gdp_growth": {
@@ -93,11 +93,11 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 7544,
+        "value": 7638,
         "year": "2025"
       },
       "life_exp": {
-        "value": 72.72,
+        "value": 72.73,
         "year": "2024"
       },
       "infant_mort": {
@@ -105,7 +105,7 @@
         "year": "2024"
       },
       "unemployment": {
-        "value": 9.19,
+        "value": 9.2,
         "year": "2025"
       },
       "internet": {
@@ -123,7 +123,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 95141207521,
+        "value": 95478924070,
         "year": "2025"
       },
       "gdp_growth": {
@@ -131,7 +131,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 20880,
+        "value": 20954,
         "year": "2025"
       },
       "life_exp": {
@@ -157,11 +157,11 @@
     },
     "CEB": {
       "population": {
-        "value": 99814596,
+        "value": 99844016,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2762562481345,
+        "value": 2775791424600,
         "year": "2025"
       },
       "gdp_growth": {
@@ -169,7 +169,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 27677,
+        "value": 27801,
         "year": "2025"
       },
       "life_exp": {
@@ -195,11 +195,11 @@
     },
     "EAR": {
       "population": {
-        "value": 3592750579,
+        "value": 3592864882,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 16406032169247,
+        "value": 16514589007507,
         "year": "2025"
       },
       "gdp_growth": {
@@ -207,7 +207,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 4566,
+        "value": 4596,
         "year": "2025"
       },
       "life_exp": {
@@ -233,11 +233,11 @@
     },
     "EAS": {
       "population": {
-        "value": 2390873921,
+        "value": 2390874393,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 33656980597208,
+        "value": 33676621600415,
         "year": "2025"
       },
       "gdp_growth": {
@@ -245,7 +245,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 14077,
+        "value": 14085,
         "year": "2025"
       },
       "life_exp": {
@@ -271,11 +271,11 @@
     },
     "EAP": {
       "population": {
-        "value": 2143908411,
+        "value": 2143912268,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 23247334500847,
+        "value": 23251384739975,
         "year": "2025"
       },
       "gdp_growth": {
@@ -283,7 +283,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 10843,
+        "value": 10845,
         "year": "2025"
       },
       "life_exp": {
@@ -309,11 +309,11 @@
     },
     "TEA": {
       "population": {
-        "value": 2117367063,
+        "value": 2117370920,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 23218679986475,
+        "value": 23222731819590,
         "year": "2025"
       },
       "gdp_growth": {
@@ -321,7 +321,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 10966,
+        "value": 10968,
         "year": "2025"
       },
       "life_exp": {
@@ -347,11 +347,11 @@
     },
     "EMU": {
       "population": {
-        "value": 358664361,
+        "value": 359528455,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 18010000307247,
+        "value": 18067375617510,
         "year": "2025"
       },
       "gdp_growth": {
@@ -359,7 +359,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 50214,
+        "value": 50253,
         "year": "2025"
       },
       "life_exp": {
@@ -385,11 +385,11 @@
     },
     "ECS": {
       "population": {
-        "value": 932525035,
+        "value": 933441290,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 32268612230367,
+        "value": 32389368617460,
         "year": "2025"
       },
       "gdp_growth": {
@@ -397,7 +397,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 34603,
+        "value": 34699,
         "year": "2025"
       },
       "life_exp": {
@@ -423,11 +423,11 @@
     },
     "ECA": {
       "population": {
-        "value": 253280471,
+        "value": 253297741,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2815874458070,
+        "value": 2848755455741,
         "year": "2025"
       },
       "gdp_growth": {
@@ -435,7 +435,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 11118,
+        "value": 11247,
         "year": "2025"
       },
       "life_exp": {
@@ -461,11 +461,11 @@
     },
     "TEC": {
       "population": {
-        "value": 462559433,
+        "value": 462573713,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 7077191807196,
+        "value": 7120566832987,
         "year": "2025"
       },
       "gdp_growth": {
@@ -473,7 +473,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 15300,
+        "value": 15393,
         "year": "2025"
       },
       "life_exp": {
@@ -499,11 +499,11 @@
     },
     "EUU": {
       "population": {
-        "value": 451127411,
+        "value": 452018246,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 21243212570163,
+        "value": 21325260007168,
         "year": "2025"
       },
       "gdp_growth": {
@@ -511,7 +511,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 47089,
+        "value": 47178,
         "year": "2025"
       },
       "life_exp": {
@@ -537,11 +537,11 @@
     },
     "FCV": {
       "population": {
-        "value": 1103451863,
+        "value": 1103563272,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1878671727975,
+        "value": 1961518392057,
         "year": "2025"
       },
       "gdp_growth": {
@@ -549,7 +549,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1703,
+        "value": 1777,
         "year": "2025"
       },
       "life_exp": {
@@ -579,7 +579,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1285481386975,
+        "value": 1322541466370,
         "year": "2025"
       },
       "gdp_growth": {
@@ -587,7 +587,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1332,
+        "value": 1370,
         "year": "2025"
       },
       "life_exp": {
@@ -613,11 +613,11 @@
     },
     "IBD": {
       "population": {
-        "value": 5006926951,
+        "value": 5006938008,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 43056359078690,
+        "value": 43120245225215,
         "year": "2025"
       },
       "gdp_growth": {
@@ -625,7 +625,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 8599,
+        "value": 8612,
         "year": "2025"
       },
       "life_exp": {
@@ -651,11 +651,11 @@
     },
     "IBT": {
       "population": {
-        "value": 6993790788,
+        "value": 6993920334,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 46251403468584,
+        "value": 46393503817509,
         "year": "2025"
       },
       "gdp_growth": {
@@ -663,7 +663,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 6613,
+        "value": 6633,
         "year": "2025"
       },
       "life_exp": {
@@ -693,7 +693,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1270032242274,
+        "value": 1292390212854,
         "year": "2025"
       },
       "gdp_growth": {
@@ -701,7 +701,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1841,
+        "value": 1874,
         "year": "2025"
       },
       "life_exp": {
@@ -727,11 +727,11 @@
     },
     "IDX": {
       "population": {
-        "value": 1297080455,
+        "value": 1297198944,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1925012147620,
+        "value": 1980868379440,
         "year": "2025"
       },
       "gdp_growth": {
@@ -739,7 +739,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1484,
+        "value": 1527,
         "year": "2025"
       },
       "life_exp": {
@@ -765,11 +765,11 @@
     },
     "IDA": {
       "population": {
-        "value": 1986863837,
+        "value": 1986982326,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 3195044389894,
+        "value": 3273258592294,
         "year": "2025"
       },
       "gdp_growth": {
@@ -777,7 +777,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1608,
+        "value": 1647,
         "year": "2025"
       },
       "life_exp": {
@@ -803,11 +803,11 @@
     },
     "LTE": {
       "population": {
-        "value": 2330425681,
+        "value": 2330341302,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 31873985161937,
+        "value": 31885276614716,
         "year": "2025"
       },
       "gdp_growth": {
@@ -815,7 +815,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 13677,
+        "value": 13683,
         "year": "2025"
       },
       "life_exp": {
@@ -841,11 +841,11 @@
     },
     "LCN": {
       "population": {
-        "value": 666592570,
+        "value": 666594127,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 7395989651242,
+        "value": 7401175574512,
         "year": "2025"
       },
       "gdp_growth": {
@@ -853,7 +853,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 11095,
+        "value": 11103,
         "year": "2025"
       },
       "life_exp": {
@@ -883,7 +883,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 6523496128944,
+        "value": 6528033648155,
         "year": "2025"
       },
       "gdp_growth": {
@@ -891,7 +891,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 10407,
+        "value": 10415,
         "year": "2025"
       },
       "life_exp": {
@@ -921,7 +921,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 7050566084339,
+        "value": 7054769675477,
         "year": "2025"
       },
       "gdp_growth": {
@@ -929,7 +929,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 10823,
+        "value": 10829,
         "year": "2025"
       },
       "life_exp": {
@@ -959,7 +959,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1653686211542,
+        "value": 1692637502851,
         "year": "2025"
       },
       "gdp_growth": {
@@ -967,7 +967,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1362,
+        "value": 1394,
         "year": "2025"
       },
       "life_exp": {
@@ -993,11 +993,11 @@
     },
     "LMY": {
       "population": {
-        "value": 6791684991,
+        "value": 6791817527,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 41478597585192,
+        "value": 41610831312732,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1005,7 +1005,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 6107,
+        "value": 6127,
         "year": "2025"
       },
       "life_exp": {
@@ -1031,11 +1031,11 @@
     },
     "MEA": {
       "population": {
-        "value": 828025185,
+        "value": 828042222,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 5135569539886,
+        "value": 5273848584725,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1043,7 +1043,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 6202,
+        "value": 6369,
         "year": "2025"
       },
       "life_exp": {
@@ -1063,17 +1063,17 @@
         "year": "2025"
       },
       "electricity": {
-        "value": 96.77,
+        "value": 96.78,
         "year": "2024"
       }
     },
     "MNA": {
       "population": {
-        "value": 753903407,
+        "value": 754014816,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2132889870483,
+        "value": 2209940501455,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1081,7 +1081,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 2829,
+        "value": 2931,
         "year": "2025"
       },
       "life_exp": {
@@ -1107,11 +1107,11 @@
     },
     "TMN": {
       "population": {
-        "value": 748489811,
+        "value": 748601220,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2115722770483,
+        "value": 2192773401455,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1119,7 +1119,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 2827,
+        "value": 2929,
         "year": "2025"
       },
       "life_exp": {
@@ -1145,11 +1145,11 @@
     },
     "MIC": {
       "population": {
-        "value": 6024194822,
+        "value": 6024215949,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 40836798203181,
+        "value": 40948399455548,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1157,7 +1157,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 6779,
+        "value": 6797,
         "year": "2025"
       },
       "life_exp": {
@@ -1187,7 +1187,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 33099237425506,
+        "value": 33100301506742,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1195,7 +1195,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 86308,
+        "value": 86311,
         "year": "2025"
       },
       "life_exp": {
@@ -1221,11 +1221,11 @@
     },
     "OED": {
       "population": {
-        "value": 1402243571,
+        "value": 1403121435,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 72543267888365,
+        "value": 72654932986878,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1233,7 +1233,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 51734,
+        "value": 51781,
         "year": "2025"
       },
       "life_exp": {
@@ -1259,11 +1259,11 @@
     },
     "OSS": {
       "population": {
-        "value": 13034928,
+        "value": 13034837,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 228636677707,
+        "value": 232814062693,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1271,7 +1271,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 17540,
+        "value": 17861,
         "year": "2025"
       },
       "life_exp": {
@@ -1301,7 +1301,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 13005809519,
+        "value": 13038535230,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1309,7 +1309,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 4720,
+        "value": 4732,
         "year": "2025"
       },
       "life_exp": {
@@ -1335,11 +1335,11 @@
     },
     "PST": {
       "population": {
-        "value": 1132621782,
+        "value": 1133519307,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 67379697065260,
+        "value": 67514507332111,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1347,7 +1347,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 59490,
+        "value": 59562,
         "year": "2025"
       },
       "life_exp": {
@@ -1377,7 +1377,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1665770125126,
+        "value": 1677194057677,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1385,7 +1385,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1470,
+        "value": 1480,
         "year": "2025"
       },
       "life_exp": {
@@ -1411,11 +1411,11 @@
     },
     "SST": {
       "population": {
-        "value": 20347135,
+        "value": 20347044,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 337311651765,
+        "value": 341343456263,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1423,7 +1423,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 16578,
+        "value": 16776,
         "year": "2025"
       },
       "life_exp": {
@@ -1453,7 +1453,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 4578021773987,
+        "value": 4530993779870,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1461,7 +1461,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 2705,
+        "value": 2677,
         "year": "2025"
       },
       "life_exp": {
@@ -1491,7 +1491,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 4578021773987,
+        "value": 4530993779870,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1499,7 +1499,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 2705,
+        "value": 2677,
         "year": "2025"
       },
       "life_exp": {
@@ -1529,7 +1529,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2211221046103,
+        "value": 2271668308130,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1537,7 +1537,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1673,
+        "value": 1719,
         "year": "2025"
       },
       "life_exp": {
@@ -1567,7 +1567,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2208834023249,
+        "value": 2269281285277,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1575,7 +1575,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1671,
+        "value": 1717,
         "year": "2025"
       },
       "life_exp": {
@@ -1605,7 +1605,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2211221046103,
+        "value": 2271668308130,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1613,7 +1613,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1673,
+        "value": 1719,
         "year": "2025"
       },
       "life_exp": {
@@ -1639,11 +1639,11 @@
     },
     "WLD": {
       "population": {
-        "value": 8215424893,
+        "value": 8216360214,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 118350166039396,
+        "value": 118618878739043,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1651,7 +1651,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 14406,
+        "value": 14437,
         "year": "2025"
       },
       "life_exp": {
@@ -1715,11 +1715,11 @@
     },
     "ALB": {
       "population": {
-        "value": 2349580,
+        "value": 2349622,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 30540188271,
+        "value": 30511562039,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1727,7 +1727,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 12998,
+        "value": 12986,
         "year": "2025"
       },
       "life_exp": {
@@ -1817,7 +1817,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 4500982732,
+        "value": 4571685777,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1825,7 +1825,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 54292,
+        "value": 55144,
         "year": "2025"
       },
       "life_exp": {
@@ -1851,7 +1851,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 122174889424,
+        "value": 121273965487,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1859,7 +1859,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 3129,
+        "value": 3106,
         "year": "2025"
       },
       "life_exp": {
@@ -1889,7 +1889,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2338196296,
+        "value": 2249425926,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1897,7 +1897,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 24819,
+        "value": 23877,
         "year": "2025"
       },
       "life_exp": {
@@ -1923,7 +1923,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 683097891619,
+        "value": 685206867644,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1931,7 +1931,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 14898,
+        "value": 14944,
         "year": "2025"
       },
       "life_exp": {
@@ -1957,11 +1957,11 @@
     },
     "ARM": {
       "population": {
-        "value": 3086700,
+        "value": 3086600,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 29243452882,
+        "value": 29308526136,
         "year": "2025"
       },
       "gdp_growth": {
@@ -1969,7 +1969,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 9474,
+        "value": 9495,
         "year": "2025"
       },
       "life_exp": {
@@ -1995,20 +1995,20 @@
     },
     "ABW": {
       "population": {
-        "value": 108785,
+        "value": 109545,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 4167588070,
-        "year": "2024"
+        "value": 4358268325,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 3.37,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 38591,
-        "year": "2024"
+        "value": 39785,
+        "year": "2025"
       },
       "life_exp": {
         "value": 76.5,
@@ -2021,11 +2021,11 @@
     },
     "AUS": {
       "population": {
-        "value": 27614411,
+        "value": 27611026,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1798518933689,
+        "value": 1804898443664,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2033,7 +2033,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 65130,
+        "value": 65369,
         "year": "2025"
       },
       "life_exp": {
@@ -2059,11 +2059,11 @@
     },
     "AUT": {
       "population": {
-        "value": 9208163,
+        "value": 9206585,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 579470021095,
+        "value": 585552838971,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2071,7 +2071,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 62930,
+        "value": 63602,
         "year": "2025"
       },
       "life_exp": {
@@ -2097,7 +2097,7 @@
     },
     "AZE": {
       "population": {
-        "value": 10246996,
+        "value": 10243620,
         "year": "2025"
       },
       "gdp_usd": {
@@ -2109,7 +2109,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 7411,
+        "value": 7413,
         "year": "2025"
       },
       "life_exp": {
@@ -2139,16 +2139,16 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 15832800000,
-        "year": "2024"
+        "value": 17218700000,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 3.8,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 39455,
-        "year": "2024"
+        "value": 42723,
+        "year": "2025"
       },
       "life_exp": {
         "value": 74.71,
@@ -2173,7 +2173,7 @@
     },
     "BHR": {
       "population": {
-        "value": 1600366,
+        "value": 1603260,
         "year": "2025"
       },
       "gdp_usd": {
@@ -2185,7 +2185,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 30597,
+        "value": 30541,
         "year": "2025"
       },
       "life_exp": {
@@ -2287,7 +2287,7 @@
     },
     "BLR": {
       "population": {
-        "value": 9085991,
+        "value": 9082690,
         "year": "2025"
       },
       "gdp_usd": {
@@ -2299,7 +2299,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 10279,
+        "value": 10283,
         "year": "2025"
       },
       "life_exp": {
@@ -2325,7 +2325,7 @@
     },
     "BEL": {
       "population": {
-        "value": 11941781,
+        "value": 11919402,
         "year": "2025"
       },
       "gdp_usd": {
@@ -2337,7 +2337,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 60750,
+        "value": 60864,
         "year": "2025"
       },
       "life_exp": {
@@ -2367,7 +2367,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 3326500000,
+        "value": 3334451638,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2375,7 +2375,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 7865,
+        "value": 7884,
         "year": "2025"
       },
       "life_exp": {
@@ -2405,7 +2405,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 24566420904,
+        "value": 29088701136,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2413,7 +2413,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1658,
+        "value": 1964,
         "year": "2025"
       },
       "life_exp": {
@@ -2443,16 +2443,16 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 9194499000,
-        "year": "2024"
+        "value": 9420000000,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 0.59,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 142250,
-        "year": "2024"
+        "value": 145922,
+        "year": "2025"
       },
       "life_exp": {
         "value": 82.49,
@@ -2469,7 +2469,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 3579320145,
+        "value": 3654054510,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2477,7 +2477,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 4493,
+        "value": 4587,
         "year": "2025"
       },
       "life_exp": {
@@ -2545,7 +2545,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 32599982936,
+        "value": 33509972470,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2553,7 +2553,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 10382,
+        "value": 10672,
         "year": "2025"
       },
       "life_exp": {
@@ -2583,7 +2583,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 19928479839,
+        "value": 19926211679,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2591,7 +2591,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 7778,
+        "value": 7777,
         "year": "2025"
       },
       "life_exp": {
@@ -2677,7 +2677,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 15031980994,
+        "value": 14997074782,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2685,7 +2685,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 32235,
+        "value": 32160,
         "year": "2025"
       },
       "life_exp": {
@@ -2711,11 +2711,11 @@
     },
     "BGR": {
       "population": {
-        "value": 6433302,
+        "value": 6430284,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 130777235530,
+        "value": 131374927524,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2723,7 +2723,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 20328,
+        "value": 20431,
         "year": "2025"
       },
       "life_exp": {
@@ -2791,7 +2791,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 3364713864,
+        "value": 3652227649,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2799,7 +2799,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 234,
+        "value": 254,
         "year": "2025"
       },
       "life_exp": {
@@ -2905,7 +2905,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 58933453924,
+        "value": 59240956794,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2913,7 +2913,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1972,
+        "value": 1983,
         "year": "2025"
       },
       "life_exp": {
@@ -2943,7 +2943,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2319899772426,
+        "value": 2321181506742,
         "year": "2025"
       },
       "gdp_growth": {
@@ -2951,7 +2951,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 55698,
+        "value": 55728,
         "year": "2025"
       },
       "life_exp": {
@@ -2981,16 +2981,16 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 7765336505,
-        "year": "2024"
+        "value": 8116592466,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 3.22,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 104293,
-        "year": "2024"
+        "value": 107017,
+        "year": "2025"
       },
       "life_exp": {
         "value": 80.54,
@@ -3007,7 +3007,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 3066109226,
+        "value": 4816325531,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3015,7 +3015,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 556,
+        "value": 874,
         "year": "2025"
       },
       "life_exp": {
@@ -3045,7 +3045,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 21472835225,
+        "value": 21465515793,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3189,7 +3189,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 457410034203,
+        "value": 457095462916,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3197,7 +3197,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 8562,
+        "value": 8556,
         "year": "2025"
       },
       "life_exp": {
@@ -3227,7 +3227,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1814920856,
+        "value": 1795766564,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3235,7 +3235,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 2056,
+        "value": 2034,
         "year": "2025"
       },
       "life_exp": {
@@ -3265,7 +3265,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 91030531317,
+        "value": 92833570213,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3273,7 +3273,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 807,
+        "value": 823,
         "year": "2025"
       },
       "life_exp": {
@@ -3413,11 +3413,11 @@
     },
     "HRV": {
       "population": {
-        "value": 3876200,
+        "value": 3874993,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 105060182186,
+        "value": 106247911304,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3425,7 +3425,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 27104,
+        "value": 27419,
         "year": "2025"
       },
       "life_exp": {
@@ -3489,20 +3489,20 @@
     },
     "CUW": {
       "population": {
-        "value": 156263,
+        "value": 157060,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 3561178212,
-        "year": "2024"
+        "value": 3820443873,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 5.13,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 22833,
-        "year": "2024"
+        "value": 24325,
+        "year": "2025"
       },
       "life_exp": {
         "value": 76.99,
@@ -3519,7 +3519,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 41225787247,
+        "value": 43294241720,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3527,7 +3527,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 41783,
+        "value": 43880,
         "year": "2025"
       },
       "life_exp": {
@@ -3553,7 +3553,7 @@
     },
     "CZE": {
       "population": {
-        "value": 10886878,
+        "value": 10912670,
         "year": "2025"
       },
       "gdp_usd": {
@@ -3565,7 +3565,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 35917,
+        "value": 35832,
         "year": "2025"
       },
       "life_exp": {
@@ -3595,7 +3595,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 462526660468,
+        "value": 470948359667,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3603,7 +3603,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 76970,
+        "value": 78372,
         "year": "2025"
       },
       "life_exp": {
@@ -3633,7 +3633,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 4624533092,
+        "value": 4489378395,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3641,7 +3641,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 3906,
+        "value": 3791,
         "year": "2025"
       },
       "life_exp": {
@@ -3671,7 +3671,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 723859259,
+        "value": 738200000,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3679,7 +3679,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 10989,
+        "value": 11207,
         "year": "2025"
       },
       "life_exp": {
@@ -3781,7 +3781,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 365254630180,
+        "value": 365254631391,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3917,11 +3917,11 @@
     },
     "EST": {
       "population": {
-        "value": 1366475,
+        "value": 1365370,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 47030833799,
+        "value": 47317799796,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3929,7 +3929,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 34418,
+        "value": 34656,
         "year": "2025"
       },
       "life_exp": {
@@ -3959,7 +3959,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 5160679613,
+        "value": 5400996516,
         "year": "2025"
       },
       "gdp_growth": {
@@ -3967,7 +3967,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 4108,
+        "value": 4300,
         "year": "2025"
       },
       "life_exp": {
@@ -3997,7 +3997,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 126358758448,
+        "value": 126358758692,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4031,20 +4031,20 @@
     },
     "FRO": {
       "population": {
-        "value": 54900,
+        "value": 54862,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 4052937170,
-        "year": "2024"
+        "value": 4452035448,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 1.94,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 74175,
-        "year": "2024"
+        "value": 81150,
+        "year": "2025"
       },
       "life_exp": {
         "value": 83.08,
@@ -4061,7 +4061,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 6198013062,
+        "value": 6175050853,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4069,7 +4069,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 6642,
+        "value": 6617,
         "year": "2025"
       },
       "life_exp": {
@@ -4095,11 +4095,11 @@
     },
     "FIN": {
       "population": {
-        "value": 5646436,
+        "value": 5644426,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 317039368820,
+        "value": 318410038365,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4107,7 +4107,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 56149,
+        "value": 56411,
         "year": "2025"
       },
       "life_exp": {
@@ -4133,11 +4133,11 @@
     },
     "FRA": {
       "population": {
-        "value": 68720337,
+        "value": 68997455,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 3366315927447,
+        "value": 3379842729587,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4145,7 +4145,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 48986,
+        "value": 48985,
         "year": "2025"
       },
       "life_exp": {
@@ -4175,16 +4175,16 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 6323716355,
-        "year": "2024"
+        "value": 6888999319,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 1.2,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 22440,
-        "year": "2024"
+        "value": 24389,
+        "year": "2025"
       },
       "life_exp": {
         "value": 84.19,
@@ -4205,7 +4205,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 21427119323,
+        "value": 23752244220,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4213,7 +4213,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 8263,
+        "value": 9160,
         "year": "2025"
       },
       "life_exp": {
@@ -4243,7 +4243,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2593673988,
+        "value": 2801736135,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4251,7 +4251,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 919,
+        "value": 993,
         "year": "2025"
       },
       "life_exp": {
@@ -4281,7 +4281,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 38143612855,
+        "value": 39536648804,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4289,7 +4289,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 9692,
+        "value": 10045,
         "year": "2025"
       },
       "life_exp": {
@@ -4315,11 +4315,11 @@
     },
     "DEU": {
       "population": {
-        "value": 83491249,
+        "value": 83522129,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 5050922925047,
+        "value": 5118495916655,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4327,7 +4327,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 60496,
+        "value": 61283,
         "year": "2025"
       },
       "life_exp": {
@@ -4357,7 +4357,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 114209905279,
+        "value": 114209908310,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4405,7 +4405,7 @@
     },
     "GRC": {
       "population": {
-        "value": 10413962,
+        "value": 10369461,
         "year": "2025"
       },
       "gdp_usd": {
@@ -4417,7 +4417,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 26948,
+        "value": 27064,
         "year": "2025"
       },
       "life_exp": {
@@ -4473,7 +4473,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1420173229,
+        "value": 1460345626,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4481,7 +4481,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 12107,
+        "value": 12449,
         "year": "2025"
       },
       "life_exp": {
@@ -4575,7 +4575,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 28346024753,
+        "value": 42451085900,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4583,7 +4583,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1877,
+        "value": 2811,
         "year": "2025"
       },
       "life_exp": {
@@ -4613,7 +4613,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2527930273,
+        "value": 2525431818,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4621,7 +4621,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1124,
+        "value": 1123,
         "year": "2025"
       },
       "life_exp": {
@@ -4651,7 +4651,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 27097477218,
+        "value": 26764944844,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4659,7 +4659,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 32414,
+        "value": 32016,
         "year": "2025"
       },
       "life_exp": {
@@ -4689,7 +4689,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 32077278409,
+        "value": 32077278491,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4765,7 +4765,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 427310315922,
+        "value": 427062659202,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4773,7 +4773,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 56983,
+        "value": 56950,
         "year": "2025"
       },
       "life_exp": {
@@ -4795,7 +4795,7 @@
     },
     "HUN": {
       "population": {
-        "value": 9514251,
+        "value": 9513965,
         "year": "2025"
       },
       "gdp_usd": {
@@ -4807,7 +4807,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 25907,
+        "value": 25908,
         "year": "2025"
       },
       "life_exp": {
@@ -4833,11 +4833,11 @@
     },
     "ISL": {
       "population": {
-        "value": 392404,
+        "value": 391884,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 38582528789,
+        "value": 38470520938,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4845,7 +4845,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 98323,
+        "value": 98168,
         "year": "2025"
       },
       "life_exp": {
@@ -4875,7 +4875,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 3956067115772,
+        "value": 3908963178796,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4883,7 +4883,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 2702,
+        "value": 2670,
         "year": "2025"
       },
       "life_exp": {
@@ -4913,7 +4913,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1445642584164,
+        "value": 1445642584145,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4951,7 +4951,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 362682115433,
+        "value": 443227989277,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4959,7 +4959,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 3924,
+        "value": 4796,
         "year": "2025"
       },
       "life_exp": {
@@ -4989,7 +4989,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 254367293538,
+        "value": 229225210892,
         "year": "2025"
       },
       "gdp_growth": {
@@ -4997,7 +4997,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 5410,
+        "value": 4875,
         "year": "2025"
       },
       "life_exp": {
@@ -5023,11 +5023,11 @@
     },
     "IRL": {
       "population": {
-        "value": 5484367,
+        "value": 5475422,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 721701359046,
+        "value": 680748080792,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5035,7 +5035,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 131592,
+        "value": 124328,
         "year": "2025"
       },
       "life_exp": {
@@ -5091,7 +5091,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 610777842874,
+        "value": 616594871569,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5099,7 +5099,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 60337,
+        "value": 60911,
         "year": "2025"
       },
       "life_exp": {
@@ -5125,11 +5125,11 @@
     },
     "ITA": {
       "population": {
-        "value": 58915656,
+        "value": 58943146,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2551556954100,
+        "value": 2559414630840,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5137,7 +5137,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 43309,
+        "value": 43422,
         "year": "2025"
       },
       "life_exp": {
@@ -5281,7 +5281,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 306239209650,
+        "value": 306329810665,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5289,7 +5289,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 14692,
+        "value": 14696,
         "year": "2025"
       },
       "life_exp": {
@@ -5357,7 +5357,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 349227254,
+        "value": 382771503,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5365,7 +5365,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 2559,
+        "value": 2804,
         "year": "2025"
       },
       "life_exp": {
@@ -5413,7 +5413,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1872374961553,
+        "value": 1881747723984,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5421,7 +5421,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 36227,
+        "value": 36408,
         "year": "2025"
       },
       "life_exp": {
@@ -5447,11 +5447,11 @@
     },
     "XKX": {
       "population": {
-        "value": 1576876,
+        "value": 1583956,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 12456403307,
+        "value": 12481308384,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5459,7 +5459,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 7899,
+        "value": 7880,
         "year": "2025"
       },
       "life_exp": {
@@ -5553,7 +5553,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 18302970219,
+        "value": 18302970218,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5587,11 +5587,11 @@
     },
     "LVA": {
       "population": {
-        "value": 1847785,
+        "value": 1852831,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 48618869160,
+        "value": 49328176525,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5599,7 +5599,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 26312,
+        "value": 26623,
         "year": "2025"
       },
       "life_exp": {
@@ -5629,16 +5629,16 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 25971643441,
-        "year": "2024"
+        "value": 36878382492,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 4.22,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 4473,
-        "year": "2024"
+        "value": 6305,
+        "year": "2025"
       },
       "life_exp": {
         "value": 77.94,
@@ -5667,7 +5667,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2573572920,
+        "value": 2518975653,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5675,7 +5675,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1089,
+        "value": 1066,
         "year": "2025"
       },
       "life_exp": {
@@ -5705,7 +5705,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 5245938900,
+        "value": 5216000000,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5713,7 +5713,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 915,
+        "value": 910,
         "year": "2025"
       },
       "life_exp": {
@@ -5743,7 +5743,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 48098909614,
+        "value": 44553798502,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5751,7 +5751,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 6449,
+        "value": 5974,
         "year": "2025"
       },
       "life_exp": {
@@ -5777,7 +5777,7 @@
     },
     "LIE": {
       "population": {
-        "value": 41024,
+        "value": 41057,
         "year": "2025"
       },
       "gdp_usd": {
@@ -5785,7 +5785,7 @@
         "year": "2024"
       },
       "gdp_pc": {
-        "value": 220167,
+        "value": 220162,
         "year": "2024"
       },
       "life_exp": {
@@ -5803,11 +5803,11 @@
     },
     "LTU": {
       "population": {
-        "value": 2888774,
+        "value": 2889128,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 95210150818,
+        "value": 96175331565,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5815,7 +5815,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 32959,
+        "value": 33289,
         "year": "2025"
       },
       "life_exp": {
@@ -5841,7 +5841,7 @@
     },
     "LUX": {
       "population": {
-        "value": 686970,
+        "value": 686466,
         "year": "2025"
       },
       "gdp_usd": {
@@ -5853,7 +5853,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 147252,
+        "value": 147360,
         "year": "2025"
       },
       "life_exp": {
@@ -5883,7 +5883,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 52061007670,
+        "value": 51640823382,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5891,7 +5891,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 75902,
+        "value": 75289,
         "year": "2025"
       },
       "life_exp": {
@@ -5917,7 +5917,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 19620352036,
+        "value": 19478810486,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5925,7 +5925,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 599,
+        "value": 595,
         "year": "2025"
       },
       "life_exp": {
@@ -5955,7 +5955,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 14918276698,
+        "value": 14139877625,
         "year": "2025"
       },
       "gdp_growth": {
@@ -5963,7 +5963,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 672,
+        "value": 636,
         "year": "2025"
       },
       "life_exp": {
@@ -5993,7 +5993,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 472193128645,
+        "value": 472730756807,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6001,7 +6001,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 13125,
+        "value": 13139,
         "year": "2025"
       },
       "life_exp": {
@@ -6031,7 +6031,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 7741066861,
+        "value": 7742275185,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6039,7 +6039,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 14615,
+        "value": 14617,
         "year": "2025"
       },
       "life_exp": {
@@ -6069,7 +6069,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 30069148581,
+        "value": 30134169939,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6077,7 +6077,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1193,
+        "value": 1196,
         "year": "2025"
       },
       "life_exp": {
@@ -6103,11 +6103,11 @@
     },
     "MLT": {
       "population": {
-        "value": 579704,
+        "value": 581252,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 27771821561,
+        "value": 27898853474,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6115,7 +6115,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 47907,
+        "value": 47998,
         "year": "2025"
       },
       "life_exp": {
@@ -6145,7 +6145,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 308000000,
+        "value": 303160600,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6153,7 +6153,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 8489,
+        "value": 8356,
         "year": "2025"
       },
       "life_exp": {
@@ -6179,7 +6179,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 11679910946,
+        "value": 12358009683,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6187,7 +6187,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 2198,
+        "value": 2325,
         "year": "2025"
       },
       "life_exp": {
@@ -6217,7 +6217,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 16157804492,
+        "value": 17616574588,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6225,7 +6225,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 12991,
+        "value": 14164,
         "year": "2025"
       },
       "life_exp": {
@@ -6255,7 +6255,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1832641364776,
+        "value": 1835039399230,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6263,7 +6263,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 13889,
+        "value": 13907,
         "year": "2025"
       },
       "life_exp": {
@@ -6293,7 +6293,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 501797600,
+        "value": 514520300,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6301,7 +6301,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 4414,
+        "value": 4526,
         "year": "2025"
       },
       "life_exp": {
@@ -6323,7 +6323,7 @@
     },
     "MDA": {
       "population": {
-        "value": 2360527,
+        "value": 2377108,
         "year": "2025"
       },
       "gdp_usd": {
@@ -6335,7 +6335,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 8622,
+        "value": 8562,
         "year": "2025"
       },
       "life_exp": {
@@ -6365,16 +6365,16 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 11125788838,
-        "year": "2024"
+        "value": 11974544304,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 1.75,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 288002,
-        "year": "2024"
+        "value": 312317,
+        "year": "2025"
       },
       "life_exp": {
         "value": 86.5,
@@ -6395,7 +6395,7 @@
     },
     "MNG": {
       "population": {
-        "value": 3568978,
+        "value": 3572835,
         "year": "2025"
       },
       "gdp_usd": {
@@ -6407,7 +6407,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 7108,
+        "value": 7101,
         "year": "2025"
       },
       "life_exp": {
@@ -6433,11 +6433,11 @@
     },
     "MNE": {
       "population": {
-        "value": 623129,
+        "value": 623115,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 9232801465,
+        "value": 9343898474,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6445,7 +6445,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 14817,
+        "value": 14995,
         "year": "2025"
       },
       "life_exp": {
@@ -6475,7 +6475,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 182374250612,
+        "value": 183972813707,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6483,7 +6483,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 4672,
+        "value": 4713,
         "year": "2025"
       },
       "life_exp": {
@@ -6513,7 +6513,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 22337997046,
+        "value": 23538139596,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6521,7 +6521,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 627,
+        "value": 661,
         "year": "2025"
       },
       "life_exp": {
@@ -6551,7 +6551,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 81665773810,
+        "value": 84501873571,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6559,7 +6559,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1489,
+        "value": 1541,
         "year": "2025"
       },
       "life_exp": {
@@ -6695,11 +6695,11 @@
     },
     "NLD": {
       "population": {
-        "value": 18087633,
+        "value": 18087118,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1332767651100,
+        "value": 1322734530825,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6707,7 +6707,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 73684,
+        "value": 73131,
         "year": "2025"
       },
       "life_exp": {
@@ -6737,16 +6737,16 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 8548919387,
-        "year": "2024"
+        "value": 8643129545,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 0.7,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 29213,
-        "year": "2024"
+        "value": 29266,
+        "year": "2025"
       },
       "life_exp": {
         "value": 78.92,
@@ -6805,7 +6805,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 22237167113,
+        "value": 22237175864,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6843,7 +6843,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 21646191388,
+        "value": 21229612235,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6851,7 +6851,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 775,
+        "value": 760,
         "year": "2025"
       },
       "life_exp": {
@@ -6915,11 +6915,11 @@
     },
     "MKD": {
       "population": {
-        "value": 1820909,
+        "value": 1820509,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 19101199817,
+        "value": 20222114610,
         "year": "2025"
       },
       "gdp_growth": {
@@ -6927,7 +6927,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 10490,
+        "value": 11108,
         "year": "2025"
       },
       "life_exp": {
@@ -7021,7 +7021,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 109604780696,
+        "value": 109726984321,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7029,7 +7029,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 19947,
+        "value": 19970,
         "year": "2025"
       },
       "life_exp": {
@@ -7059,7 +7059,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 407307214476,
+        "value": 408629049469,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7067,7 +7067,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1596,
+        "value": 1601,
         "year": "2025"
       },
       "life_exp": {
@@ -7097,7 +7097,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 345000000,
+        "value": 351677063,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7105,7 +7105,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 19532,
+        "value": 19910,
         "year": "2025"
       },
       "life_exp": {
@@ -7131,7 +7131,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 90462600000,
+        "value": 90698788153,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7139,7 +7139,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 19790,
+        "value": 19841,
         "year": "2025"
       },
       "life_exp": {
@@ -7169,7 +7169,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 32498658654,
+        "value": 33105616141,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7177,7 +7177,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 3020,
+        "value": 3076,
         "year": "2025"
       },
       "life_exp": {
@@ -7283,7 +7283,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 487086123720,
+        "value": 487086127339,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7317,11 +7317,11 @@
     },
     "POL": {
       "population": {
-        "value": 36435861,
+        "value": 36415130,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1035491784197,
+        "value": 1041178199053,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7329,7 +7329,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 28420,
+        "value": 28592,
         "year": "2025"
       },
       "life_exp": {
@@ -7355,11 +7355,11 @@
     },
     "PRT": {
       "population": {
-        "value": 10804871,
+        "value": 11405627,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 346639825142,
+        "value": 348643001618,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7367,7 +7367,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 32082,
+        "value": 30568,
         "year": "2025"
       },
       "life_exp": {
@@ -7427,11 +7427,11 @@
     },
     "QAT": {
       "population": {
-        "value": 2972215,
+        "value": 2873401,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 215559615385,
+        "value": 215559590920,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7439,7 +7439,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 72525,
+        "value": 75019,
         "year": "2025"
       },
       "life_exp": {
@@ -7465,11 +7465,11 @@
     },
     "ROU": {
       "population": {
-        "value": 19020271,
+        "value": 19042237,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 428677977855,
+        "value": 431700170005,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7477,7 +7477,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 22538,
+        "value": 22671,
         "year": "2025"
       },
       "life_exp": {
@@ -7545,7 +7545,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 16372132990,
+        "value": 16372132985,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7651,7 +7651,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 981293587,
+        "value": 971563701,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7659,7 +7659,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 4084,
+        "value": 4044,
         "year": "2025"
       },
       "life_exp": {
@@ -7689,7 +7689,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1276942933333,
+        "value": 1273554666667,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7697,7 +7697,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 34537,
+        "value": 34445,
         "year": "2025"
       },
       "life_exp": {
@@ -7727,7 +7727,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 37006536238,
+        "value": 42486288398,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7735,7 +7735,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1955,
+        "value": 2244,
         "year": "2025"
       },
       "life_exp": {
@@ -7761,11 +7761,11 @@
     },
     "SRB": {
       "population": {
-        "value": 6549143,
+        "value": 6549901,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 99953324473,
+        "value": 101547466035,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7773,7 +7773,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 15262,
+        "value": 15504,
         "year": "2025"
       },
       "life_exp": {
@@ -7913,7 +7913,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1887728480,
+        "value": 1894919827,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7921,7 +7921,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 42978,
+        "value": 43142,
         "year": "2025"
       },
       "life_exp": {
@@ -7935,7 +7935,7 @@
     },
     "SVK": {
       "population": {
-        "value": 5413813,
+        "value": 5414429,
         "year": "2025"
       },
       "gdp_usd": {
@@ -7947,7 +7947,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 28544,
+        "value": 28540,
         "year": "2025"
       },
       "life_exp": {
@@ -7973,11 +7973,11 @@
     },
     "SVN": {
       "population": {
-        "value": 2130986,
+        "value": 2132979,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 79648204979,
+        "value": 80421666007,
         "year": "2025"
       },
       "gdp_growth": {
@@ -7985,7 +7985,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 37376,
+        "value": 37704,
         "year": "2025"
       },
       "life_exp": {
@@ -8053,7 +8053,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 12995200000,
+        "value": 13234000000,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8061,7 +8061,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 661,
+        "value": 673,
         "year": "2025"
       },
       "life_exp": {
@@ -8091,7 +8091,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 427184325997,
+        "value": 449658292724,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8099,7 +8099,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 6598,
+        "value": 6945,
         "year": "2025"
       },
       "life_exp": {
@@ -8147,11 +8147,11 @@
     },
     "ESP": {
       "population": {
-        "value": 49355143,
+        "value": 49359198,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1906453309986,
+        "value": 1909685061758,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8159,7 +8159,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 38627,
+        "value": 38690,
         "year": "2025"
       },
       "life_exp": {
@@ -8189,7 +8189,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 108825231671,
+        "value": 108825231841,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8227,7 +8227,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1183514815,
+        "value": 1173518519,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8235,7 +8235,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 25223,
+        "value": 25010,
         "year": "2025"
       },
       "life_exp": {
@@ -8261,7 +8261,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 2656444444,
+        "value": 2656448148,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8325,7 +8325,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1255222222,
+        "value": 1195514815,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8333,7 +8333,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 12562,
+        "value": 11964,
         "year": "2025"
       },
       "life_exp": {
@@ -8397,7 +8397,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 4523657797,
+        "value": 4745177947,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8405,7 +8405,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 7070,
+        "value": 7416,
         "year": "2025"
       },
       "life_exp": {
@@ -8435,7 +8435,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 668998664082,
+        "value": 676540484618,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8443,7 +8443,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 63133,
+        "value": 63845,
         "year": "2025"
       },
       "life_exp": {
@@ -8469,7 +8469,7 @@
     },
     "CHE": {
       "population": {
-        "value": 9092436,
+        "value": 9087659,
         "year": "2025"
       },
       "gdp_usd": {
@@ -8481,7 +8481,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 114769,
+        "value": 114829,
         "year": "2025"
       },
       "life_exp": {
@@ -8507,7 +8507,7 @@
     },
     "SYR": {
       "population": {
-        "value": 25620427,
+        "value": 25731836,
         "year": "2025"
       },
       "gdp_usd": {
@@ -8583,7 +8583,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 90143496090,
+        "value": 95897488050,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8621,7 +8621,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 577009981112,
+        "value": 576949980155,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8629,7 +8629,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 8057,
+        "value": 8056,
         "year": "2025"
       },
       "life_exp": {
@@ -8659,7 +8659,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1902180258,
+        "value": 2000599600,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8667,7 +8667,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1341,
+        "value": 1410,
         "year": "2025"
       },
       "life_exp": {
@@ -8735,7 +8735,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 679218219,
+        "value": 683971012,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8743,7 +8743,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 6547,
+        "value": 6593,
         "year": "2025"
       },
       "life_exp": {
@@ -8773,7 +8773,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 25942749718,
+        "value": 25925646607,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8781,7 +8781,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 18967,
+        "value": 18955,
         "year": "2025"
       },
       "life_exp": {
@@ -8811,7 +8811,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 57502836548,
+        "value": 57278949476,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8819,7 +8819,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 4657,
+        "value": 4639,
         "year": "2025"
       },
       "life_exp": {
@@ -8849,7 +8849,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1597293229287,
+        "value": 1602859554620,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8857,7 +8857,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 18599,
+        "value": 18664,
         "year": "2025"
       },
       "life_exp": {
@@ -8921,16 +8921,16 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1745378000,
-        "year": "2024"
+        "value": 1839400000,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 4.4,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 37507,
-        "year": "2024"
+        "value": 39257,
+        "year": "2025"
       },
       "life_exp": {
         "value": 78.18,
@@ -8951,7 +8951,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 57345435,
+        "value": 70232049,
         "year": "2025"
       },
       "gdp_growth": {
@@ -8959,7 +8959,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 6041,
+        "value": 7399,
         "year": "2025"
       },
       "life_exp": {
@@ -8981,7 +8981,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 61985829288,
+        "value": 61985829290,
         "year": "2025"
       },
       "gdp_growth": {
@@ -9057,16 +9057,16 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 552324919096,
-        "year": "2024"
+        "value": 614398363861,
+        "year": "2025"
       },
       "gdp_growth": {
         "value": 6.23,
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 50274,
-        "year": "2024"
+        "value": 53365,
+        "year": "2025"
       },
       "life_exp": {
         "value": 83.07,
@@ -9091,11 +9091,11 @@
     },
     "GBR": {
       "population": {
-        "value": 69487000,
+        "value": 69502000,
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 4002587541846,
+        "value": 4008819486937,
         "year": "2025"
       },
       "gdp_growth": {
@@ -9103,7 +9103,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 57602,
+        "value": 57679,
         "year": "2025"
       },
       "life_exp": {
@@ -9171,7 +9171,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 85347696278,
+        "value": 85346772166,
         "year": "2025"
       },
       "gdp_growth": {
@@ -9209,7 +9209,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 147038081129,
+        "value": 169071621508,
         "year": "2025"
       },
       "gdp_growth": {
@@ -9217,7 +9217,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 3968,
+        "value": 4563,
         "year": "2025"
       },
       "life_exp": {
@@ -9247,7 +9247,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 1353658841,
+        "value": 1343602743,
         "year": "2025"
       },
       "gdp_growth": {
@@ -9255,7 +9255,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 4039,
+        "value": 4009,
         "year": "2025"
       },
       "life_exp": {
@@ -9319,7 +9319,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 514697215165,
+        "value": 514697215172,
         "year": "2025"
       },
       "gdp_growth": {
@@ -9447,7 +9447,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 28879806220,
+        "value": 31278084482,
         "year": "2025"
       },
       "gdp_growth": {
@@ -9455,7 +9455,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 1318,
+        "value": 1427,
         "year": "2025"
       },
       "life_exp": {
@@ -9485,7 +9485,7 @@
         "year": "2025"
       },
       "gdp_usd": {
-        "value": 51215643906,
+        "value": 48763723498,
         "year": "2025"
       },
       "gdp_growth": {
@@ -9493,7 +9493,7 @@
         "year": "2025"
       },
       "gdp_pc": {
-        "value": 3021,
+        "value": 2877,
         "year": "2025"
       },
       "life_exp": {

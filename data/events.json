@@ -2969,5 +2969,23 @@
     "kind": "source_error",
     "source": "World Bank (rebase check)",
     "message": "Fetch failed: HTTP 502 for https://api.worldbank.org/v2/country/ETH/indicator/NY.GDP.MKTP.CN;NY.GDP.MKTP.CD?source=2&format=json&per_page=200&date=2015:2026"
+  },
+  {
+    "at": "2026-12-18T09:41:44.951Z",
+    "kind": "source_recovered",
+    "source": "World Bank IDS",
+    "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-18T09:45:58.859Z",
+    "kind": "source_recovered",
+    "source": "World Bank / UN World Population Prospects",
+    "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-18T09:46:12.110Z",
+    "kind": "source_recovered",
+    "source": "World Bank (rebase check)",
+    "message": "Source recovered"
   }
 ]

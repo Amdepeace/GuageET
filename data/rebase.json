@@ -1,7 +1,7 @@
 {
   "source": "World Bank WDI (NY.GDP.MKTP.CN, NY.GDP.MKTP.CD)",
   "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CN?locations=ET",
-  "fetchedAt": "2026-12-16T14:27:21.764Z",
+  "fetchedAt": "2026-12-18T09:46:01.169Z",
   "available": true,
   "gdpBirr": [
     {
@@ -22,31 +22,31 @@
     },
     {
       "period": "2019",
-      "value": 2690751351429.61
+      "value": 2690751351400
     },
     {
       "period": "2020",
-      "value": 3374746938320.35
+      "value": 3374746938300
     },
     {
       "period": "2021",
-      "value": 4341024222764.68
+      "value": 4341024222800
     },
     {
       "period": "2022",
-      "value": 6157015233269.95
+      "value": 6157015233300
     },
     {
       "period": "2023",
-      "value": 8723116783644.14
+      "value": 8723116783600
     },
     {
       "period": "2024",
-      "value": 11784561448851.9
+      "value": 11784561448900
     },
     {
       "period": "2025",
-      "value": 15094419030534.4
+      "value": 15094419030500
     }
   ],
   "gdpUsd": [
@@ -68,37 +68,37 @@
     },
     {
       "period": "2019",
-      "value": 91834517113.6386
+      "value": 91834517112.628
     },
     {
       "period": "2020",
-      "value": 98676811061.9985
+      "value": 98676811061.4035
     },
     {
       "period": "2021",
-      "value": 109070960370.972
+      "value": 109070960371.859
     },
     {
       "period": "2022",
-      "value": 123140304665.399
+      "value": 123140304666
     },
     {
       "period": "2023",
-      "value": 135874093203.18
+      "value": 135874093202.492
     },
     {
       "period": "2024",
-      "value": 149740297952.375
+      "value": 149740297952.986
     },
     {
       "period": "2025",
-      "value": 126358758448.356
+      "value": 126358758691.674
     }
   ],
   "check": {
     "status": "old_series",
     "latestPeriod": "2025",
-    "wbLatestBirr": 15094419030534.4,
+    "wbLatestBirr": 15094419030500,
     "oldSeriesBirr": 15090000000000,
     "newSeriesBirr": 24030000000000,
     "gapToNewPct": 59.2,
