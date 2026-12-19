@@ -2987,5 +2987,11 @@
     "kind": "source_recovered",
     "source": "World Bank (rebase check)",
     "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-19T09:16:35.733Z",
+    "kind": "source_error",
+    "source": "World Bank (world indicators)",
+    "message": "Fetch failed: The operation was aborted due to timeout"
   }
 ]

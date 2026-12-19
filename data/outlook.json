@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:46:13.966Z",
+  "generatedAt": "2026-12-19T09:25:35.907Z",
   "available": true,
   "skillful": false,
   "series": "Conflict events per month, Ethiopia (ACLED via HDX HAPI)",
@@ -155,7 +155,7 @@
     },
     {
       "month": "2026-11",
-      "value": 318
+      "value": 326
     }
   ],
   "forecast": []

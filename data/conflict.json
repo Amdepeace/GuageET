@@ -1,7 +1,7 @@
 {
   "source": "ACLED via HDX HAPI",
   "sourceUrl": "https://hdx-hapi.readthedocs.io/en/latest/data_usage_guides/coordination_and_context/#conflict-events",
-  "fetchedAt": "2026-12-18T09:42:08.083Z",
+  "fetchedAt": "2026-12-19T09:22:16.534Z",
   "available": true,
   "note": "ACLED data via HDX HAPI. Counts are reported events; areas with little media or partner reporting are under-counted, and recent months are often revised upward. Event counts say nothing about the scale of each event.",
   "through": "2026-11",
@@ -180,7 +180,7 @@
       "name": "North Wello",
       "region": "Amhara",
       "events": 313,
-      "fatalities": 922,
+      "fatalities": 924,
       "eventsPrior": 245,
       "fatalitiesPrior": 690,
       "byType": {
@@ -283,14 +283,14 @@
     "ET0311": {
       "name": "Central Gondar",
       "region": "Amhara",
-      "events": 118,
+      "events": 122,
       "fatalities": 516,
       "eventsPrior": 141,
       "fatalitiesPrior": 492,
       "byType": {
         "civilian_targeting": 8,
         "demonstration": 0,
-        "political_violence": 110
+        "political_violence": 114
       }
     },
     "ET0312": {
@@ -374,14 +374,14 @@
     "ET0406": {
       "name": "North Shewa (OR)",
       "region": "Oromia",
-      "events": 64,
-      "fatalities": 163,
+      "events": 66,
+      "fatalities": 165,
       "eventsPrior": 84,
       "fatalitiesPrior": 201,
       "byType": {
-        "civilian_targeting": 14,
+        "civilian_targeting": 15,
         "demonstration": 1,
-        "political_violence": 49
+        "political_violence": 50
       }
     },
     "ET0407": {
@@ -491,14 +491,14 @@
     "ET0415": {
       "name": "West Guji",
       "region": "Oromia",
-      "events": 9,
-      "fatalities": 14,
+      "events": 11,
+      "fatalities": 24,
       "eventsPrior": 17,
       "fatalitiesPrior": 24,
       "byType": {
-        "civilian_targeting": 3,
+        "civilian_targeting": 4,
         "demonstration": 1,
-        "political_violence": 5
+        "political_violence": 6
       }
     },
     "ET0416": {
@@ -1048,7 +1048,7 @@
       }
     },
     "ET07-XXX": {
-      "name": "Alle",
+      "name": "Konso",
       "region": "Central Ethiopia",
       "events": 0,
       "fatalities": 0,
@@ -1372,8 +1372,8 @@
     },
     {
       "month": "2026-11",
-      "events": 318,
-      "fatalities": 856
+      "events": 326,
+      "fatalities": 870
     }
   ]
 }
