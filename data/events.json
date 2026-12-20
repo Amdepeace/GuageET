@@ -2993,5 +2993,11 @@
     "kind": "source_error",
     "source": "World Bank (world indicators)",
     "message": "Fetch failed: The operation was aborted due to timeout"
+  },
+  {
+    "at": "2026-12-20T09:22:57.304Z",
+    "kind": "source_recovered",
+    "source": "World Bank (world indicators)",
+    "message": "Source recovered"
   }
 ]
