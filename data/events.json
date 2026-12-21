@@ -2999,5 +2999,17 @@
     "kind": "source_recovered",
     "source": "World Bank (world indicators)",
     "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-21T10:41:15.234Z",
+    "kind": "source_error",
+    "source": "IMF PortWatch",
+    "message": "Fetch failed: Bab el-Mandeb Strait: ArcGIS error 429: Unable to perform query. Too many requests.; Suez Canal: ArcGIS error 429: Unable to perform query. Too many requests."
+  },
+  {
+    "at": "2026-12-21T10:48:12.352Z",
+    "kind": "source_error",
+    "source": "IMF PortWatch (ports)",
+    "message": "Fetch failed: ArcGIS error 429: Unable to perform query. Too many requests."
   }
 ]

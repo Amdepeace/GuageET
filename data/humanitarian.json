@@ -1,7 +1,7 @@
 {
   "source": "HDX (HAPI)",
   "sourceUrl": "https://data.humdata.org/",
-  "fetchedAt": "2026-12-20T09:25:45.855Z",
+  "fetchedAt": "2026-12-21T10:43:27.452Z",
   "available": true,
   "note": "Each figure carries its own reference period and original provider (WFP, IPC, OCHA). Some HDX series update infrequently.",
   "peopleInNeed": {
@@ -16,45 +16,38 @@
   "foodPrices": [
     {
       "commodity": "Maize (white)",
-      "price": 7625,
+      "price": 8825,
       "unit": "100 KG",
       "currency": "ETB",
-      "period": "2026-09-15"
+      "period": "2026-11-15"
     },
     {
       "commodity": "Sorghum (white)",
-      "price": 10200,
+      "price": 11800,
       "unit": "100 KG",
       "currency": "ETB",
-      "period": "2026-07-15"
+      "period": "2026-11-15"
     },
     {
       "commodity": "Teff (mixed)",
-      "price": 12500,
+      "price": 12300,
       "unit": "100 KG",
       "currency": "ETB",
-      "period": "2026-07-15"
+      "period": "2026-11-15"
     },
     {
       "commodity": "Wheat",
-      "price": 10267,
+      "price": 11100,
       "unit": "100 KG",
       "currency": "ETB",
-      "period": "2026-09-15"
-    },
-    {
-      "commodity": "Wheat (white)",
-      "price": 7000,
-      "unit": "100 KG",
-      "currency": "ETB",
-      "period": "2024-10-15"
+      "period": "2026-11-15"
     },
     {
       "commodity": "Wheat flour",
-      "price": 12800,
+      "price": 14900,
       "unit": "100 KG",
       "currency": "ETB",
-      "period": "2026-09-15"
+      "period": "2026-11-15"
     }
   ]
 }
