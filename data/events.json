@@ -3023,5 +3023,29 @@
     "kind": "source_error",
     "source": "ESX interbank money market",
     "message": "Fetch failed: fetch failed"
+  },
+  {
+    "at": "2026-12-23T10:00:21.107Z",
+    "kind": "source_recovered",
+    "source": "IMF PortWatch",
+    "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-23T10:04:43.691Z",
+    "kind": "source_recovered",
+    "source": "Ethiopian Securities Exchange",
+    "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-23T10:04:46.504Z",
+    "kind": "source_recovered",
+    "source": "ESX interbank money market",
+    "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-23T10:04:54.431Z",
+    "kind": "source_recovered",
+    "source": "IMF PortWatch (ports)",
+    "message": "Source recovered"
   }
 ]

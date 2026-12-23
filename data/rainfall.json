@@ -1,36 +1,36 @@
 {
   "source": "Open-Meteo Historical Weather (ERA5)",
   "sourceUrl": "https://open-meteo.com/en/docs/historical-weather-api",
-  "fetchedAt": "2026-12-22T10:23:15.679Z",
+  "fetchedAt": "2026-12-23T10:04:17.155Z",
   "available": true,
   "note": "ERA5 reanalysis sampled at each region's centre point, so it is a coarse regional screen, not a measurement. Normal = 1991–2020 average for the same 90 calendar days. Regions in a dry season have tiny normals, so percentages there swing widely and are not coloured as anomalies.",
   "baseline": "1991–2020",
   "windowDays": 90,
-  "from": "2026-09-17",
-  "to": "2026-12-15",
+  "from": "2026-09-18",
+  "to": "2026-12-16",
   "regions": {
     "ET01": {
       "name": "Tigray",
       "mm": 92,
-      "normalMm": 16,
-      "pct": 591
+      "normalMm": 15,
+      "pct": 624
     },
     "ET02": {
       "name": "Afar",
       "mm": 27,
       "normalMm": 16,
-      "pct": 171
+      "pct": 172
     },
     "ET03": {
       "name": "Amhara",
-      "mm": 178,
-      "normalMm": 65,
-      "pct": 274
+      "mm": 164,
+      "normalMm": 62,
+      "pct": 264
     },
     "ET04": {
       "name": "Oromia",
       "mm": 344,
-      "normalMm": 431,
+      "normalMm": 430,
       "pct": 80
     },
     "ET05": {
@@ -41,63 +41,63 @@
     },
     "ET06": {
       "name": "Benishangul-Gumuz",
-      "mm": 71,
-      "normalMm": 197,
+      "mm": 69,
+      "normalMm": 192,
       "pct": 36
     },
     "ET07": {
       "name": "Central Ethiopia",
-      "mm": 97,
-      "normalMm": 264,
+      "mm": 93,
+      "normalMm": 253,
       "pct": 37
     },
     "ET08": {
       "name": "South Ethiopia",
       "mm": 134,
       "normalMm": 113,
-      "pct": 118
+      "pct": 119
     },
     "ET11": {
       "name": "South West Ethiopia",
       "mm": 165,
-      "normalMm": 256,
+      "normalMm": 254,
       "pct": 65
     },
     "ET12": {
       "name": "Gambela",
-      "mm": 158,
-      "normalMm": 241,
+      "mm": 157,
+      "normalMm": 239,
       "pct": 66
     },
     "ET13": {
       "name": "Harari",
-      "mm": 88,
-      "normalMm": 122,
-      "pct": 72
+      "mm": 81,
+      "normalMm": 121,
+      "pct": 67
     },
     "ET14": {
       "name": "Addis Ababa",
-      "mm": 64,
-      "normalMm": 154,
-      "pct": 42
+      "mm": 53,
+      "normalMm": 146,
+      "pct": 36
     },
     "ET15": {
       "name": "Dire Dawa",
       "mm": 52,
       "normalMm": 42,
-      "pct": 125
+      "pct": 124
     },
     "ET16": {
       "name": "Sidama",
-      "mm": 604,
-      "normalMm": 442,
-      "pct": 137
+      "mm": 597,
+      "normalMm": 433,
+      "pct": 138
     },
     "ET99": {
       "name": "Contested",
-      "mm": 69,
-      "normalMm": 72,
-      "pct": 96
+      "mm": 67,
+      "normalMm": 68,
+      "pct": 99
     }
   },
   "climatology": {
