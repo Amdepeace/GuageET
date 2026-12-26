@@ -1,7 +1,7 @@
 {
   "source": "World Bank projects (Ethiopia)",
   "sourceUrl": "https://projects.worldbank.org/en/projects-operations/projects-list?countrycode_exact=ET",
-  "fetchedAt": "2026-12-25T10:34:56.068Z",
+  "fetchedAt": "2026-12-26T10:02:14.901Z",
   "available": true,
   "note": "Public-sector development finance from the World Bank's open projects API, not private investment offers. Commitment is the amount the Bank lists (0 means not yet stated); pipeline projects can change or drop. Sector labels are the Bank's and are often blank for pipeline projects.",
   "projects": [

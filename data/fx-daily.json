@@ -366,6 +366,15 @@
       "source": "open.er-api.com",
       "sourceUrl": "https://www.er-api.com/",
       "fetchedAt": "2026-12-25T10:31:13.637Z"
+    },
+    {
+      "value": 161.366911,
+      "unit": "ETB per USD",
+      "asOf": "2026-12-26",
+      "period": "2026-12-26",
+      "source": "open.er-api.com",
+      "sourceUrl": "https://www.er-api.com/",
+      "fetchedAt": "2026-12-26T09:58:30.068Z"
     }
   ]
 }
