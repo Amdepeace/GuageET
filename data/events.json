@@ -3071,5 +3071,17 @@
     "kind": "source_recovered",
     "source": "ESX interbank money market",
     "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-28T11:37:11.188Z",
+    "kind": "source_error",
+    "source": "IMF PortWatch",
+    "message": "Fetch failed: Bab el-Mandeb Strait: ArcGIS error 429: Unable to perform query. Too many requests.; Suez Canal: ArcGIS error 429: Unable to perform query. Too many requests."
+  },
+  {
+    "at": "2026-12-28T11:43:56.313Z",
+    "kind": "source_error",
+    "source": "IMF PortWatch (ports)",
+    "message": "Fetch failed: ArcGIS error 429: Unable to perform query. Too many requests."
   }
 ]

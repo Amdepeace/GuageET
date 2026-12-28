@@ -1,15 +1,14 @@
 {
   "source": "HDX (HAPI)",
   "sourceUrl": "https://data.humdata.org/",
-  "fetchedAt": "2026-12-27T10:19:32.784Z",
+  "fetchedAt": "2026-12-28T11:39:01.495Z",
   "available": true,
   "note": "Each figure carries its own reference period and original provider (WFP, IPC, OCHA). Some HDX series update infrequently.",
-  "peopleInNeed": {
-    "value": 21360484,
-    "population": 126500000,
-    "period": "2024-01-01"
+  "peopleInNeed": null,
+  "ipcPhase3plus": {
+    "value": 16756345,
+    "period": "2021-05-01"
   },
-  "ipcPhase3plus": null,
   "foodPrices": [
     {
       "commodity": "Maize (white)",
