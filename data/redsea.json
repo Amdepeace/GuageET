@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T10:17:28.928Z",
+  "fetchedAt": "2026-12-30T10:46:42.390Z",
   "source": "IMF PortWatch",
   "sourceUrl": "https://portwatch.imf.org/",
   "chokepoints": [
@@ -615,41 +615,6 @@
       "name": "Suez Canal",
       "history": [
         {
-          "date": "2026-08-23",
-          "ships": 37,
-          "capacity": 1057863
-        },
-        {
-          "date": "2026-08-24",
-          "ships": 46,
-          "capacity": 1546509
-        },
-        {
-          "date": "2026-08-25",
-          "ships": 51,
-          "capacity": 1607129
-        },
-        {
-          "date": "2026-08-26",
-          "ships": 41,
-          "capacity": 1797218
-        },
-        {
-          "date": "2026-08-27",
-          "ships": 33,
-          "capacity": 990230
-        },
-        {
-          "date": "2026-08-28",
-          "ships": 39,
-          "capacity": 1407614
-        },
-        {
-          "date": "2026-08-29",
-          "ships": 38,
-          "capacity": 1096394
-        },
-        {
           "date": "2026-08-30",
           "ships": 53,
           "capacity": 1691917
@@ -847,7 +812,7 @@
         {
           "date": "2026-10-08",
           "ships": 37,
-          "capacity": 1710276
+          "capacity": 1710275
         },
         {
           "date": "2026-10-09",
@@ -1213,9 +1178,44 @@
           "date": "2026-12-20",
           "ships": 52,
           "capacity": 1671833
+        },
+        {
+          "date": "2026-12-21",
+          "ships": 46,
+          "capacity": 2246321
+        },
+        {
+          "date": "2026-12-22",
+          "ships": 44,
+          "capacity": 2307707
+        },
+        {
+          "date": "2026-12-23",
+          "ships": 45,
+          "capacity": 2123270
+        },
+        {
+          "date": "2026-12-24",
+          "ships": 39,
+          "capacity": 2179844
+        },
+        {
+          "date": "2026-12-25",
+          "ships": 61,
+          "capacity": 2332212
+        },
+        {
+          "date": "2026-12-26",
+          "ships": 46,
+          "capacity": 1701029
+        },
+        {
+          "date": "2026-12-27",
+          "ships": 32,
+          "capacity": 1386950
         }
       ],
-      "baselineShips": 42
+      "baselineShips": 43
     }
   ]
 }
