@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T10:46:42.390Z",
+  "fetchedAt": "2026-12-31T10:55:47.313Z",
   "source": "IMF PortWatch",
   "sourceUrl": "https://portwatch.imf.org/",
   "chokepoints": [
@@ -7,41 +7,6 @@
       "id": "chokepoint4",
       "name": "Bab el-Mandeb Strait",
       "history": [
-        {
-          "date": "2026-08-23",
-          "ships": 29,
-          "capacity": 1117466
-        },
-        {
-          "date": "2026-08-24",
-          "ships": 36,
-          "capacity": 1155194
-        },
-        {
-          "date": "2026-08-25",
-          "ships": 25,
-          "capacity": 907715
-        },
-        {
-          "date": "2026-08-26",
-          "ships": 26,
-          "capacity": 765317
-        },
-        {
-          "date": "2026-08-27",
-          "ships": 21,
-          "capacity": 685258
-        },
-        {
-          "date": "2026-08-28",
-          "ships": 27,
-          "capacity": 952444
-        },
-        {
-          "date": "2026-08-29",
-          "ships": 20,
-          "capacity": 641277
-        },
         {
           "date": "2026-08-30",
           "ships": 29,
@@ -606,6 +571,41 @@
           "date": "2026-12-20",
           "ships": 34,
           "capacity": 846446
+        },
+        {
+          "date": "2026-12-21",
+          "ships": 29,
+          "capacity": 1205202
+        },
+        {
+          "date": "2026-12-22",
+          "ships": 34,
+          "capacity": 1236917
+        },
+        {
+          "date": "2026-12-23",
+          "ships": 36,
+          "capacity": 1214053
+        },
+        {
+          "date": "2026-12-24",
+          "ships": 19,
+          "capacity": 928730
+        },
+        {
+          "date": "2026-12-25",
+          "ships": 20,
+          "capacity": 593165
+        },
+        {
+          "date": "2026-12-26",
+          "ships": 27,
+          "capacity": 906730
+        },
+        {
+          "date": "2026-12-27",
+          "ships": 26,
+          "capacity": 1092268
         }
       ],
       "baselineShips": 27

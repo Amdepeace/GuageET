@@ -3083,5 +3083,17 @@
     "kind": "source_error",
     "source": "IMF PortWatch (ports)",
     "message": "Fetch failed: ArcGIS error 429: Unable to perform query. Too many requests."
+  },
+  {
+    "at": "2026-12-31T10:55:52.458Z",
+    "kind": "source_recovered",
+    "source": "IMF PortWatch",
+    "message": "Source recovered"
+  },
+  {
+    "at": "2026-12-31T10:59:27.656Z",
+    "kind": "source_recovered",
+    "source": "IMF PortWatch (ports)",
+    "message": "Source recovered"
   }
 ]
