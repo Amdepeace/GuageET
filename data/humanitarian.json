@@ -1,7 +1,7 @@
 {
   "source": "HDX (HAPI)",
   "sourceUrl": "https://data.humdata.org/",
-  "fetchedAt": "2026-12-31T10:58:04.900Z",
+  "fetchedAt": "2027-01-01T11:06:56.354Z",
   "available": true,
   "note": "Each figure carries its own reference period and original provider (WFP, IPC, OCHA). Some HDX series update infrequently.",
   "peopleInNeed": {
@@ -9,9 +9,42 @@
     "population": 126500000,
     "period": "2024-01-01"
   },
-  "ipcPhase3plus": {
-    "value": 16756345,
-    "period": "2021-05-01"
-  },
-  "foodPrices": []
+  "ipcPhase3plus": null,
+  "foodPrices": [
+    {
+      "commodity": "Maize (white)",
+      "price": 8825,
+      "unit": "100 KG",
+      "currency": "ETB",
+      "period": "2026-11-15"
+    },
+    {
+      "commodity": "Sorghum (white)",
+      "price": 11800,
+      "unit": "100 KG",
+      "currency": "ETB",
+      "period": "2026-11-15"
+    },
+    {
+      "commodity": "Teff (mixed)",
+      "price": 12300,
+      "unit": "100 KG",
+      "currency": "ETB",
+      "period": "2026-11-15"
+    },
+    {
+      "commodity": "Wheat",
+      "price": 11100,
+      "unit": "100 KG",
+      "currency": "ETB",
+      "period": "2026-11-15"
+    },
+    {
+      "commodity": "Wheat flour",
+      "price": 14900,
+      "unit": "100 KG",
+      "currency": "ETB",
+      "period": "2026-11-15"
+    }
+  ]
 }

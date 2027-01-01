@@ -3095,5 +3095,17 @@
     "kind": "source_recovered",
     "source": "IMF PortWatch (ports)",
     "message": "Source recovered"
+  },
+  {
+    "at": "2027-01-01T11:09:04.382Z",
+    "kind": "source_error",
+    "source": "Ethiopian Securities Exchange",
+    "message": "Fetch failed: fetch failed"
+  },
+  {
+    "at": "2027-01-01T11:09:50.146Z",
+    "kind": "source_error",
+    "source": "ESX interbank money market",
+    "message": "Fetch failed: fetch failed"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "source": "World Bank WDI",
   "sourceUrl": "https://data.worldbank.org/",
-  "fetchedAt": "2026-12-31T10:54:45.881Z",
+  "fetchedAt": "2027-01-01T11:04:00.835Z",
   "countries": {
     "AFE": {
       "population": {
@@ -3454,17 +3454,9 @@
         "value": 10937203,
         "year": "2025"
       },
-      "gdp_usd": {
-        "value": 107352000000,
-        "year": "2020"
-      },
       "gdp_growth": {
         "value": -1.06,
         "year": "2024"
-      },
-      "gdp_pc": {
-        "value": 9605,
-        "year": "2020"
       },
       "life_exp": {
         "value": 78.26,
@@ -3905,10 +3897,6 @@
       "unemployment": {
         "value": 5.98,
         "year": "2025"
-      },
-      "internet": {
-        "value": 14.35,
-        "year": "2020"
       },
       "electricity": {
         "value": 55.3,
@@ -6573,10 +6561,6 @@
       "unemployment": {
         "value": 3.05,
         "year": "2025"
-      },
-      "internet": {
-        "value": 45.45,
-        "year": "2020"
       },
       "electricity": {
         "value": 80.4,
