@@ -3107,5 +3107,17 @@
     "kind": "source_error",
     "source": "ESX interbank money market",
     "message": "Fetch failed: fetch failed"
+  },
+  {
+    "at": "2027-01-02T10:26:56.803Z",
+    "kind": "source_recovered",
+    "source": "Ethiopian Securities Exchange",
+    "message": "Source recovered"
+  },
+  {
+    "at": "2027-01-02T10:26:59.964Z",
+    "kind": "source_recovered",
+    "source": "ESX interbank money market",
+    "message": "Source recovered"
   }
 ]

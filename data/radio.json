@@ -1,21 +1,10 @@
 {
   "source": "Radio Browser directory",
   "sourceUrl": "https://www.radio-browser.info/",
-  "fetchedAt": "2027-01-01T11:08:18.047Z",
+  "fetchedAt": "2027-01-02T10:26:53.674Z",
   "available": true,
   "note": "Station list and stream addresses come from the Radio Browser community directory, which health-checks each stream; a stream can still be down or blocked for you. Audio plays straight from each station's own stream host. This dashboard is not affiliated with any station.",
   "stations": [
-    {
-      "id": "4cc6b1aa-5bf4-4fa6-87d2-9c687a854f8a",
-      "name": "Ethio FM 107.8",
-      "url": "https://stream.zeno.fm/72y045deqeruv",
-      "codec": "MP3",
-      "bitrate": 128,
-      "language": "amharic",
-      "tags": "public radio",
-      "homepage": "https://zeno.fm/radio/ethiofm107_8/",
-      "lastCheck": "2027-01-01"
-    },
     {
       "id": "566306b4-6f54-4ab6-a238-adcef2b645fd",
       "name": "Sheger FM 102.1",
@@ -25,6 +14,17 @@
       "language": "",
       "tags": "",
       "homepage": "https://www.shegerfm.com/",
+      "lastCheck": "2027-01-01"
+    },
+    {
+      "id": "4cc6b1aa-5bf4-4fa6-87d2-9c687a854f8a",
+      "name": "Ethio FM 107.8",
+      "url": "https://stream.zeno.fm/72y045deqeruv",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "amharic",
+      "tags": "public radio",
+      "homepage": "https://zeno.fm/radio/ethiofm107_8/",
       "lastCheck": "2027-01-01"
     },
     {
@@ -39,36 +39,14 @@
       "lastCheck": "2027-01-01"
     },
     {
-      "id": "dbbee4e3-a0ee-4405-9d70-2a558233dcc4",
-      "name": "Ahadu Radio",
-      "url": "https://stream-155.zeno.fm/txxpndf1wwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0eHhwbmRmMXd3enV2IiwiaG9zdCI6InN0cmVhbS0xNTUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ilp6VmgwOG5XUUFtWXQySm5OYk5XbXciLCJpYXQiOjE3MzAyMjY1NTksImV4cCI6MTczMDIyNjYxOX0.AnMCHL-Etgnu9fOBcU_h1hawhJJv_PcXGHBS2BOlzV0",
+      "id": "a46114c6-db82-4d3b-a9da-4a981504f7ff",
+      "name": "EthiOldies",
+      "url": "https://www.ethioldies.com/listen/ethioldies/radio.mp3",
       "codec": "MP3",
-      "bitrate": 128,
+      "bitrate": 192,
       "language": "",
       "tags": "",
-      "homepage": "https://www.ahaduradio.com/",
-      "lastCheck": "2027-01-01"
-    },
-    {
-      "id": "1711b4da-1e44-49c1-98be-a690d8decacb",
-      "name": "Tizta ትዝታ FM",
-      "url": "https://stream.zeno.fm/55nlq5yzqlftv",
-      "codec": "MP3",
-      "bitrate": 128,
-      "language": "amharic",
-      "tags": "ambient,slow,tizta",
-      "homepage": "https://zeno.fm/radio/tizita-fm/",
-      "lastCheck": "2027-01-01"
-    },
-    {
-      "id": "ead338ab-3b2b-4835-bad0-dcc270b102f4",
-      "name": "FM ADDIS 97-1",
-      "url": "https://stream.zeno.fm/rb6wbrap7yzuv",
-      "codec": "MP3",
-      "bitrate": 128,
-      "language": "amharic",
-      "tags": "public radio",
-      "homepage": "https://zeno.fm/radio/ebc-fm-addis-97-1/",
+      "homepage": "https://www.ethioldies.com/",
       "lastCheck": "2027-01-01"
     },
     {
@@ -80,39 +58,50 @@
       "language": "amharic,english,oromo",
       "tags": "",
       "homepage": "",
-      "lastCheck": "2027-01-01"
+      "lastCheck": "2027-01-02"
     },
     {
-      "id": "9192cd80-b402-4b63-b265-066d065b8659",
-      "name": "Taem Radio ጣዕም ሬድዮ",
-      "url": "https://stream.zeno.fm/ffg8htkh1k0uv",
+      "id": "22dd8fd6-ee1a-445b-af52-18dc574cff2d",
+      "name": "Bisrat FM 101.1 Addis Ababa · 101.1 FM",
+      "url": "https://bisratfm-atunwadigital.streamguys1.com/bisratfm",
       "codec": "MP3",
       "bitrate": 128,
-      "language": "amharic",
-      "tags": "",
-      "homepage": "https://www.taemmedia.com/",
-      "lastCheck": "2027-01-01"
-    },
-    {
-      "id": "89e889e1-124c-4c36-882b-c666ef83189b",
-      "name": "Ethiopian Orthodox Church Mezmur",
-      "url": "https://stream.zeno.fm/pfaho9uockwuv",
-      "codec": "MP3",
-      "bitrate": 128,
-      "language": "amharic",
-      "tags": "orthodox,religious",
-      "homepage": "https://zeno.fm/radio/orthodox/",
-      "lastCheck": "2026-12-31"
-    },
-    {
-      "id": "a46114c6-db82-4d3b-a9da-4a981504f7ff",
-      "name": "EthiOldies",
-      "url": "https://www.ethioldies.com/listen/ethioldies/radio.mp3",
-      "codec": "MP3",
-      "bitrate": 192,
       "language": "",
       "tags": "",
-      "homepage": "https://www.ethioldies.com/",
+      "homepage": "https://radio-ethiopia.com/stations",
+      "lastCheck": "2027-01-01"
+    },
+    {
+      "id": "1711b4da-1e44-49c1-98be-a690d8decacb",
+      "name": "Tizta ትዝታ FM",
+      "url": "https://stream.zeno.fm/55nlq5yzqlftv",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "amharic",
+      "tags": "ambient,slow,tizta",
+      "homepage": "https://zeno.fm/radio/tizita-fm/",
+      "lastCheck": "2027-01-02"
+    },
+    {
+      "id": "ead338ab-3b2b-4835-bad0-dcc270b102f4",
+      "name": "FM ADDIS 97-1",
+      "url": "https://stream.zeno.fm/rb6wbrap7yzuv",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "amharic",
+      "tags": "public radio",
+      "homepage": "https://zeno.fm/radio/ebc-fm-addis-97-1/",
+      "lastCheck": "2027-01-02"
+    },
+    {
+      "id": "dbbee4e3-a0ee-4405-9d70-2a558233dcc4",
+      "name": "Ahadu Radio",
+      "url": "https://stream-155.zeno.fm/txxpndf1wwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0eHhwbmRmMXd3enV2IiwiaG9zdCI6InN0cmVhbS0xNTUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ilp6VmgwOG5XUUFtWXQySm5OYk5XbXciLCJpYXQiOjE3MzAyMjY1NTksImV4cCI6MTczMDIyNjYxOX0.AnMCHL-Etgnu9fOBcU_h1hawhJJv_PcXGHBS2BOlzV0",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "",
+      "tags": "",
+      "homepage": "https://www.ahaduradio.com/",
       "lastCheck": "2027-01-01"
     },
     {
@@ -127,36 +116,14 @@
       "lastCheck": "2027-01-01"
     },
     {
-      "id": "dbabf997-a292-4112-9cf8-308ba92ff2fa",
-      "name": "EBC Radio 104.7 Addis Abeba",
-      "url": "https://stream-25.zeno.fm/2xguamap7yzuv",
-      "codec": "MP3",
-      "bitrate": 128,
-      "language": "arabic,english,french",
-      "tags": "",
-      "homepage": "https://ebc.et/",
-      "lastCheck": "2027-01-01"
-    },
-    {
-      "id": "0af2ed70-732c-4475-b206-6a937bb895ed",
-      "name": "Amharic Live Sport የኳስ ኮሜኔታተር",
-      "url": "https://stream.zeno.fm/bqtruhn4q98uv",
+      "id": "89e889e1-124c-4c36-882b-c666ef83189b",
+      "name": "Ethiopian Orthodox Church Mezmur",
+      "url": "https://stream.zeno.fm/pfaho9uockwuv",
       "codec": "MP3",
       "bitrate": 128,
       "language": "amharic",
-      "tags": "amharic,football,soccer,sports",
-      "homepage": "https://zeno.fm/radio/Mereja/",
-      "lastCheck": "2027-01-01"
-    },
-    {
-      "id": "22dd8fd6-ee1a-445b-af52-18dc574cff2d",
-      "name": "Bisrat FM 101.1 Addis Ababa · 101.1 FM",
-      "url": "https://bisratfm-atunwadigital.streamguys1.com/bisratfm",
-      "codec": "MP3",
-      "bitrate": 128,
-      "language": "",
-      "tags": "",
-      "homepage": "https://radio-ethiopia.com/stations",
+      "tags": "orthodox,religious",
+      "homepage": "https://zeno.fm/radio/orthodox/",
       "lastCheck": "2027-01-01"
     },
     {
@@ -171,6 +138,28 @@
       "lastCheck": "2027-01-01"
     },
     {
+      "id": "9192cd80-b402-4b63-b265-066d065b8659",
+      "name": "Taem Radio ጣዕም ሬድዮ",
+      "url": "https://stream.zeno.fm/ffg8htkh1k0uv",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "amharic",
+      "tags": "",
+      "homepage": "https://www.taemmedia.com/",
+      "lastCheck": "2027-01-02"
+    },
+    {
+      "id": "dbabf997-a292-4112-9cf8-308ba92ff2fa",
+      "name": "EBC Radio 104.7 Addis Abeba",
+      "url": "https://stream-25.zeno.fm/2xguamap7yzuv",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "arabic,english,french",
+      "tags": "",
+      "homepage": "https://ebc.et/",
+      "lastCheck": "2027-01-02"
+    },
+    {
       "id": "5188257a-5ae1-4294-b6b5-479caae85f31",
       "name": "Addis Music",
       "url": "https://stream.zeno.fm/umguj2baxdctv",
@@ -179,17 +168,17 @@
       "language": "amharic",
       "tags": "",
       "homepage": "https://zeno.fm/radio/addis-music/",
-      "lastCheck": "2027-01-01"
+      "lastCheck": "2027-01-02"
     },
     {
-      "id": "94984219-a38e-47b3-ba54-206761e93d62",
-      "name": "YeneVibe Radio",
-      "url": "https://stream.yeneviberadio.com/",
+      "id": "0af2ed70-732c-4475-b206-6a937bb895ed",
+      "name": "Amharic Live Sport የኳስ ኮሜኔታተር",
+      "url": "https://stream.zeno.fm/bqtruhn4q98uv",
       "codec": "MP3",
       "bitrate": 128,
-      "language": "amharic,english",
-      "tags": "addis ababa,amharic,entertainment,ethio-pop,ethiopian,talk,tizita",
-      "homepage": "https://yeneviberadio.com/",
+      "language": "amharic",
+      "tags": "amharic,football,soccer,sports",
+      "homepage": "https://zeno.fm/radio/Mereja/",
       "lastCheck": "2027-01-01"
     },
     {
@@ -201,6 +190,17 @@
       "language": "amharic,english,oromo",
       "tags": "",
       "homepage": "https://a2.asurahosting.com/",
+      "lastCheck": "2027-01-01"
+    },
+    {
+      "id": "94984219-a38e-47b3-ba54-206761e93d62",
+      "name": "YeneVibe Radio",
+      "url": "https://stream.yeneviberadio.com/",
+      "codec": "MP3",
+      "bitrate": 128,
+      "language": "amharic,english",
+      "tags": "addis ababa,amharic,entertainment,ethio-pop,ethiopian,talk,tizita",
+      "homepage": "https://yeneviberadio.com/",
       "lastCheck": "2027-01-01"
     },
     {
